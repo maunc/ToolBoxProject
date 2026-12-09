@@ -29,7 +29,6 @@ data class ToolBoxItemData(
         const val TOOL_BOX_ITEM_PUSH_BOX = 6//推箱子
         const val TOOL_BOX_ITEM_FTP = 7//FTP
         const val TOOL_BOX_ITEM_DEVICE_MSG = 8//设备信息
-        const val TOOL_BOX_ITEM_TORRENT_PARSE = 9//种子解析（.torrent 文件）
     }
 }
 
@@ -46,6 +45,9 @@ interface ToolBoxItemDao {
 
     @Query("SELECT * FROM tool_box_item order by itemSort ASC")
     fun queryToolBoxList(): MutableList<ToolBoxItemData>
+
+    @Query("DELETE FROM tool_box_item WHERE itemType = 9")
+    fun deleteRemovedToolBoxItem()
 
     @Update
     fun updateToolBoxItem(toolBoxItemData: MutableList<ToolBoxItemData>)

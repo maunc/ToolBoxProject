@@ -59,16 +59,16 @@
 -keepattributes Signature, InnerClasses, EnclosingMethod
 
 # 保留基类泛型签名及继承层级，避免 release 下反射获取泛型失败
--keep class com.maunc.toolbox.commonbase.base.BaseActivity { *; }
--keep class com.maunc.toolbox.commonbase.base.BaseFragment { *; }
--keep class com.maunc.toolbox.commonbase.base.BaseDialog { *; }
--keep class com.maunc.toolbox.commonbase.base.BaseBottomDialog { *; }
--keep class com.maunc.toolbox.commonbase.base.BaseViewModel { *; }
--keep class * extends com.maunc.toolbox.commonbase.base.BaseActivity { *; }
--keep class * extends com.maunc.toolbox.commonbase.base.BaseFragment { *; }
--keep class * extends com.maunc.toolbox.commonbase.base.BaseDialog { *; }
--keep class * extends com.maunc.toolbox.commonbase.base.BaseBottomDialog { *; }
--keep class * extends com.maunc.toolbox.commonbase.base.BaseViewModel { *; }
+-keep class com.maunc.base.ui.BaseActivity { *; }
+-keep class com.maunc.base.ui.BaseFragment { *; }
+-keep class com.maunc.base.ui.BaseDialog { *; }
+-keep class com.maunc.base.ui.BaseBottomDialog { *; }
+-keep class com.maunc.base.ui.BaseViewModel { *; }
+-keep class * extends com.maunc.base.ui.BaseActivity { *; }
+-keep class * extends com.maunc.base.ui.BaseFragment { *; }
+-keep class * extends com.maunc.base.ui.BaseDialog { *; }
+-keep class * extends com.maunc.base.ui.BaseBottomDialog { *; }
+-keep class * extends com.maunc.base.ui.BaseViewModel { *; }
 
 # R8 missing classes (来自 mapping/release/missing_rules.txt)
 -dontwarn java.beans.BeanInfo
@@ -83,6 +83,3 @@
 -keep class com.chad.library.adapter.base.viewholder.BaseDataBindingHolder { *; }
 -keep class * extends com.chad.library.adapter.base.viewholder.BaseDataBindingHolder { *; }
 
-# libtorrent4j：JNI / SWIG
--keep class org.libtorrent4j.swig.libtorrent_jni { *; }
--keep class org.libtorrent4j.swig.** { *; }

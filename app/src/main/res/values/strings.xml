@@ -22,7 +22,6 @@
     <string name="tool_box_item_ftp_text">FTP文件传输</string>
     <string name="tool_box_item_device_msg_text">设备参数信息</string>
     <string name="tool_box_item_local_file_text">内部存储设备</string>
-    <string name="tool_box_item_torrent_parse_text">种子解析</string>
 
     <string name="common_builtin_tips">长按可添加到个人列表</string>
     <string name="common_builtin_title_tv">内置数据列表</string>
@@ -252,17 +251,4 @@
     <string name="ftp_server_default_pass_word_text">123456</string>
     <string name="ftp_server_default_share_dir_text">/sdcard</string>
 
-    <!--torrent-->
-    <string name="torrent_main_empty_tips_text">未检索到本地 .torrent 文件</string>
-    <string name="torrent_main_parse_torrent_failed_text">读取或解析种子失败</string>
-    <string name="torrent_main_file_size_label">大小：%s</string>
-    <string name="torrent_main_list_action_parse">解析</string>
-    <string name="torrent_download_started">已开始下载，保存目录：%s</string>
-    <string name="torrent_download_failed">下载失败</string>
-    <string name="torrent_magnet_dialog_title">磁链下载</string>
-    <string name="torrent_magnet_dialog_hint">magnet:?xt=urn:btih:…</string>
-    <string name="torrent_magnet_dialog_confirm">开始下载</string>
-    <string name="torrent_magnet_progress_title">磁链任务</string>
-    <string name="torrent_magnet_progress_speed_sz">下行 %1$s</string>
-    <string name="torrent_magnet_progress_done_sz">已完成 %1$s / %2$s</string>
 </resources>

@@ -130,7 +130,6 @@ dependencies {
     implementation(project(":library_ffmpeg"))
     implementation(project(":library_usb_manager"))
     implementation(project(":library_ftp_server"))
-    implementation(project(":library_torrent"))
 
     implementation(libs.ext.room.ktx)
     implementation(libs.ext.room.runtime)
