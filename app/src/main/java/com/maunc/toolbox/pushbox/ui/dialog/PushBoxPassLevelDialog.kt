@@ -6,7 +6,7 @@ import com.maunc.base.ext.clickScale
 import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseDialog
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.databinding.DialogPushBoxPassLevelBinding
 import com.maunc.toolbox.pushbox.constant.formatTimeStampToHMS
 import com.maunc.toolbox.pushbox.viewmodel.PushBoxPassLevelViewModel
@@ -20,7 +20,7 @@ class PushBoxPassLevelDialog :
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setStyle(STYLE_NORMAL, R.style.Dialog_Transparent)
+        setStyle(STYLE_NORMAL, com.maunc.base.R.style.Dialog_Transparent)
     }
 
     override fun initView(savedInstanceState: Bundle?) {
@@ -50,13 +50,13 @@ class PushBoxPassLevelDialog :
 
     fun setCurrentLevel(levelIndex: Int): PushBoxPassLevelDialog {
         this.titleText =
-            String.format(obtainString(R.string.push_box_main_pass_level_text), levelIndex)
+            String.format(obtainString(com.maunc.base.R.string.push_box_main_pass_level_text), levelIndex)
         return this
     }
 
     fun setTime(time: Long): PushBoxPassLevelDialog {
         this.timeText = String.format(
-            obtainString(R.string.push_box_main_pass_level_time_text),
+            obtainString(com.maunc.base.R.string.push_box_main_pass_level_time_text),
             formatTimeStampToHMS(time)
         )
         return this
@@ -64,7 +64,7 @@ class PushBoxPassLevelDialog :
 
     fun setMoveNum(moveNum: Int): PushBoxPassLevelDialog {
         this.moveNumText =
-            String.format(obtainString(R.string.push_box_main_pass_level_move_num_text), moveNum)
+            String.format(obtainString(com.maunc.base.R.string.push_box_main_pass_level_move_num_text), moveNum)
         return this
     }
 

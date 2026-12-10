@@ -29,7 +29,7 @@ class DeviceMessageActivity : BaseActivity<DeviceMessageViewModel, ActivityDevic
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.tool_box_item_device_msg_text)
+            obtainString(com.maunc.base.R.string.tool_box_item_device_msg_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

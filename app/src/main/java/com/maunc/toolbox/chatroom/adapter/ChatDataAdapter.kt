@@ -19,7 +19,7 @@ import com.maunc.toolbox.chatroom.data.ChatRecordData
 import com.maunc.toolbox.chatroom.data.LoadImageType
 import com.maunc.toolbox.chatroom.data.LoadRecordType
 import com.maunc.toolbox.chatroom.data.convertTime
-import com.maunc.toolbox.commonbase.constant.THIRTY_SECOND
+import com.maunc.base.constant.THIRTY_SECOND
 
 @SuppressLint("SetTextI18n")
 class ChatDataAdapter : BaseMultiItemQuickAdapter<ChatData, BaseViewHolder>() {
@@ -120,11 +120,11 @@ class ChatDataAdapter : BaseMultiItemQuickAdapter<ChatData, BaseViewHolder>() {
         when (itemType) {
             //用户头像
             ChatData.CHAT_TEXT_TYPE, ChatData.CHAT_IMAGE_TYPE, ChatData.CHAT_VOICE_TYPE -> {
-                userIconView.loadImageCircleCrop(R.drawable.icon_default_iv)
+                userIconView.loadImageCircleCrop(com.maunc.base.R.drawable.icon_default_iv)
             }
             //机器人头像
             ChatData.CHAT_BOT_TEXT_TYPE -> {
-                userIconView.loadImageCircleCrop(R.drawable.icon_lucia)
+                userIconView.loadImageCircleCrop(com.maunc.base.R.drawable.icon_lucia)
             }
         }
     }

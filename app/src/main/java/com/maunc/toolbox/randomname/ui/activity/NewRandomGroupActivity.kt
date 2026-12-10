@@ -11,7 +11,7 @@ import com.maunc.base.ext.showSoftInputKeyBoard
 import com.maunc.base.ext.spaceProhibitedInput
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.base.utils.KeyBroadUtils
 import com.maunc.toolbox.databinding.ActivityNewRandomGroupBinding
 import com.maunc.toolbox.randomname.constant.RESULT_SOURCE_FROM_NEW_GROUP_PAGE
@@ -26,7 +26,7 @@ class NewRandomGroupActivity :
 
     @SuppressLint("SetTextI18n")
     override fun initView(savedInstanceState: Bundle?) {
-        enterActivityAnim(R.anim.enter_new_data_page_anim)
+        enterActivityAnim(com.maunc.base.R.anim.enter_new_data_page_anim)
         mDatabind.newGroupViewModel = mViewModel
         mDatabind.newGroupEdit.isFocusable = true
         mDatabind.newGroupEdit.isFocusableInTouchMode = true
@@ -45,12 +45,12 @@ class NewRandomGroupActivity :
             mViewModel.initiateCreateNewGroupEvent()
         }
         mDatabind.newGroupEdit.spaceProhibitedInput {
-            mViewModel.inputErrorTips.value = getString(R.string.new_group_edit_no_space_tips_text)
+            mViewModel.inputErrorTips.value = getString(com.maunc.base.R.string.new_group_edit_no_space_tips_text)
             mViewModel.showInputErrorTips.value = true
         }
         mDatabind.newGroupEdit.addEditTextListener(afterTextChanged = { editStr ->
             mViewModel.showDeleteEditIcon.value = editStr.isNotEmpty()
-            mViewModel.inputErrorTips.value = getString(R.string.new_group_edit_max_tips_text)
+            mViewModel.inputErrorTips.value = getString(com.maunc.base.R.string.new_group_edit_max_tips_text)
             mViewModel.showInputErrorTips.value = editStr.length >= mViewModel.newGroupEditMaxNum
             mViewModel.newGroupName.value = editStr
         })
@@ -70,7 +70,7 @@ class NewRandomGroupActivity :
         action()
         finishCurrentResultToActivity(
             resultCode = RESULT_SOURCE_FROM_NEW_GROUP_PAGE,
-            exitAnim = R.anim.exit_new_data_page_anim,
+            exitAnim = com.maunc.base.R.anim.exit_new_data_page_anim,
             intent = obtainIntentPutData(mutableMapOf<String, Any>().apply {
                 put(WHETHER_DATA_HAS_CHANGE, mViewModel.whetherDataHasChange.value!!)
             })

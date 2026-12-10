@@ -11,7 +11,7 @@ import com.maunc.base.ext.obtainIntentPutData
 import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
+import com.maunc.base.constant.COMMON_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityManageNameBinding
 import com.maunc.toolbox.randomname.adapter.ManageGroupWithNameAdapter
@@ -59,7 +59,7 @@ class ManageNameActivity :
                 val randomNameGroupWithName = data[pos]
                 CommonDialog().setTitle(
                     String.format(
-                        obtainString(R.string.manage_delete_tips_text),
+                        obtainString(com.maunc.base.R.string.manage_delete_tips_text),
                         randomNameGroupWithName.randomName
                     )
                 ).setSureListener {

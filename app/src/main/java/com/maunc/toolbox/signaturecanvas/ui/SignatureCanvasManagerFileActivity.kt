@@ -21,7 +21,7 @@ class SignatureCanvasManagerFileActivity :
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.signatureCanvasManagerFileViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.signature_canvas_setting_manager_file_text)
+            obtainString(com.maunc.base.R.string.signature_canvas_setting_manager_file_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

@@ -15,31 +15,31 @@ class TurnTableSettingViewModel : BaseViewModel<BaseModel>() {
     fun initRecyclerData() = mutableListOf<TurnTableSettingData>().mutableListInsert(
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_MANAGER_DATA_TYPE,
-            settingType = obtainString(R.string.turn_table_title_manager_data_tv)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_manager_data_tv)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_BUILTIN_DATA_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_select_data)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_select_data)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_ENABLE_TOUCH_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_enable_touch)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_enable_touch)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_ENABLE_SOUND_EFFECT_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_enable_sound)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_enable_sound)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_COLOR_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_color)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_color)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_ANIM_INTERPOLATOR_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_anim_interpolator)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_anim_interpolator)
         ),
         TurnTableSettingData(
             itemType = TurnTableSettingData.TURN_TABLE_DELETE_ALL_DATA_TYPE,
-            settingType = obtainString(R.string.turn_table_title_setting_delete_all)
+            settingType = obtainString(com.maunc.base.R.string.turn_table_title_setting_delete_all)
         ),
     )
 

@@ -218,13 +218,13 @@ class PushBoxGameView(
     //初始化图片资源
     private fun initPic() {
         picList = arrayOfNulls(8)
-        obtainDrawable(R.drawable.icon_push_box_qiang)?.let { loadPic(WALL, it) }
-        obtainDrawable(R.drawable.icon_push_box_goal)?.let { loadPic(GOAL, it) }
-        obtainDrawable(R.drawable.icon_push_box_lu)?.let { loadPic(ROAD, it) }
-        obtainDrawable(R.drawable.icon_push_box_xiangzi)?.let { loadPic(BOX, it) }
-        obtainDrawable(R.drawable.icon_push_box_boxgoal)?.let { loadPic(BOX_AT_GOAL, it) }
-        obtainDrawable(R.drawable.icon_push_box_ren)?.let { loadPic(MAN, it) }
-        obtainDrawable(R.drawable.icon_push_box_rengoal)?.let { loadPic(MAN_AT_GOAL, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_qiang)?.let { loadPic(WALL, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_goal)?.let { loadPic(GOAL, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_lu)?.let { loadPic(ROAD, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_xiangzi)?.let { loadPic(BOX, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_boxgoal)?.let { loadPic(BOX_AT_GOAL, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_ren)?.let { loadPic(MAN, it) }
+        obtainDrawable(com.maunc.base.R.drawable.icon_push_box_rengoal)?.let { loadPic(MAN_AT_GOAL, it) }
     }
 
     //加载图片

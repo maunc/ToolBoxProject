@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegMainActivity" android:exported="false" />
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegMp4ToMp3Activity" android:exported="false" />
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegM3u8ToMp4Activity" android:exported="false" />
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegH265OrH264ToMp4Activity" android:exported="false" />
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegMergeMp4Activity" android:exported="false" />
+        <activity android:name="com.maunc.toolbox.ffmpeg.ui.FFmpegMp4ToGifActivity" android:exported="false" />
+    </application>
+</manifest>

@@ -9,7 +9,7 @@ import com.maunc.base.ext.toastShort
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
+import com.maunc.base.constant.COMMON_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityRandomBuiltinDataBinding
 import com.maunc.toolbox.randomname.adapter.RandomSelectGroupAdapter
@@ -19,7 +19,7 @@ class RandomBuiltinDataActivity :
     BaseActivity<RandomBuiltinDataViewModel, ActivityRandomBuiltinDataBinding>() {
 
     private val builtinSelectTipsDialog by lazy {
-        CommonDialog().setTitle(obtainString(R.string.common_builtin_select_tips_tv))
+        CommonDialog().setTitle(obtainString(com.maunc.base.R.string.common_builtin_select_tips_tv))
     }
 
     private val randomBuiltinAdapter: RandomSelectGroupAdapter by lazy {
@@ -48,7 +48,7 @@ class RandomBuiltinDataActivity :
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.common_builtin_title_tv)
+            obtainString(com.maunc.base.R.string.common_builtin_title_tv)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

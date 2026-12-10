@@ -52,7 +52,7 @@ class PushBoxMainActivity : BaseActivity<PushBoxMainViewModel, ActivityPushBoxMa
 
         override fun onCurrentGradeMoveNumber(currentNumber: Int) {
             mDatabind.pushBoxMainCurrentMoveNumTv.text = String.format(
-                obtainString(R.string.push_box_main_current_move_num_text), currentNumber
+                obtainString(com.maunc.base.R.string.push_box_main_current_move_num_text), currentNumber
             )
         }
 
@@ -124,11 +124,11 @@ class PushBoxMainActivity : BaseActivity<PushBoxMainViewModel, ActivityPushBoxMa
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.tool_box_item_push_box_text)
+            obtainString(com.maunc.base.R.string.tool_box_item_push_box_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_setting)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_setting)
         mDatabind.commonToolBar.commonToolBarCompatButton.clickScale {
             startTargetActivity(PushBoxSettingActivity::class.java)
         }
@@ -173,18 +173,18 @@ class PushBoxMainActivity : BaseActivity<PushBoxMainViewModel, ActivityPushBoxMa
         mDatabind.pushBoxMainCurrentIndexTv.text = "第${currentIndex + 1}关"
         mDatabind.pushBoxGameView.setGateIndex(currentIndex)
         mDatabind.pushBoxMainCurrentMoveNumTv.text =
-            String.format(obtainString(R.string.push_box_main_current_move_num_text), 0)
+            String.format(obtainString(com.maunc.base.R.string.push_box_main_current_move_num_text), 0)
         obtainMMKV.putInt(pushBoxCurrentGradleIndex, currentIndex)
     }
 
     override fun createObserver() {
         appViewModel.pushBoxControllerSize.observe(this) {
             when (it) {
-                PUSH_BOX_CONTROLLER_SIZE_MIN -> handleControllerSize(obtainDimens(R.dimen.dp_50))
-                PUSH_BOX_CONTROLLER_SIZE_MIN_TWO -> handleControllerSize(obtainDimens(R.dimen.dp_75))
-                PUSH_BOX_CONTROLLER_SIZE_MEDIUM -> handleControllerSize(obtainDimens(R.dimen.dp_100))
-                PUSH_BOX_CONTROLLER_SIZE_MAX_TWO -> handleControllerSize(obtainDimens(R.dimen.dp_125))
-                PUSH_BOX_CONTROLLER_SIZE_MAX -> handleControllerSize(obtainDimens(R.dimen.dp_150))
+                PUSH_BOX_CONTROLLER_SIZE_MIN -> handleControllerSize(obtainDimens(com.maunc.base.R.dimen.dp_50))
+                PUSH_BOX_CONTROLLER_SIZE_MIN_TWO -> handleControllerSize(obtainDimens(com.maunc.base.R.dimen.dp_75))
+                PUSH_BOX_CONTROLLER_SIZE_MEDIUM -> handleControllerSize(obtainDimens(com.maunc.base.R.dimen.dp_100))
+                PUSH_BOX_CONTROLLER_SIZE_MAX_TWO -> handleControllerSize(obtainDimens(com.maunc.base.R.dimen.dp_125))
+                PUSH_BOX_CONTROLLER_SIZE_MAX -> handleControllerSize(obtainDimens(com.maunc.base.R.dimen.dp_150))
             }
         }
         appViewModel.pushBoxViewTouch.observe(this) {

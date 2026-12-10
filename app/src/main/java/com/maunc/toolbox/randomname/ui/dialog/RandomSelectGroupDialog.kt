@@ -49,7 +49,7 @@ class RandomSelectGroupDialog :
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setStyle(STYLE_NORMAL, R.style.Dialog_Transparent)
+        setStyle(STYLE_NORMAL, com.maunc.base.R.style.Dialog_Transparent)
     }
 
     override fun initView(savedInstanceState: Bundle?) {

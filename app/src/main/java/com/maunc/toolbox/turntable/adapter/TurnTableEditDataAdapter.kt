@@ -11,7 +11,7 @@ import com.maunc.base.ext.addEditTextListener
 import com.maunc.base.ext.showSoftInputKeyBoard
 import com.maunc.base.ext.spaceProhibitedInput
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.ONE_DELAY_MILLIS
+import com.maunc.base.constant.ONE_DELAY_MILLIS
 import com.maunc.toolbox.turntable.data.TurnTableEditData
 
 class TurnTableEditDataAdapter :

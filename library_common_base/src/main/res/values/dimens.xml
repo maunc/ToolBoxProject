@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <dimen name="common_tool_bar_height">60dp</dimen>
     <dimen name="common_tool_bar_icon_size">30dp</dimen>
@@ -77,4 +76,67 @@
     <dimen name="common_dialog_control_width">140dp</dimen>
     <dimen name="common_dialog_control_height">55dp</dimen>
     <dimen name="common_loading_dialog_size">190dp</dimen>
+
+    <!--sp-->
+    <dimen name="sp_18">18sp</dimen>
+
+    <!--commonDialog-->
+    <dimen name="common_dialog_width">300dp</dimen>
+    <!--commonLoadingDialog-->
+    <!--**********************************  随机点名  **********************************-->
+    <!--randomWelcomePage-->
+    <dimen name="welcome_control_button_width">260dp</dimen>
+    <dimen name="welcome_control_button_height">80dp</dimen>
+    <dimen name="welcome_control_button_tv_size">24sp</dimen>
+    <!--randomManageGroupPage-->
+    <dimen name="manage_group_item_height">100dp</dimen>
+    <dimen name="manage_group_item_line_margin_horizontal">40dp</dimen>
+    <dimen name="manage_group_item_expand_icon_size">30dp</dimen>
+    <!--randomNewGroupPage-->
+    <dimen name="new_group_layout_height">170dp</dimen>
+    <dimen name="new_group_edit_height">55dp</dimen>
+    <!--randomNewNameWithGroupPage-->
+    <dimen name="new_name_with_group_layout_height">170dp</dimen>
+    <dimen name="new_name_with_group_edit_height">55dp</dimen>
+    <dimen name="new_name_with_group_loading_size">25dp</dimen>
+    <dimen name="new_name_with_group_button_width">45dp</dimen>
+    <dimen name="new_name_with_group_button_height">30dp</dimen>
+    <!--randomSelectGroup-->
+    <dimen name="select_group_dialog_width">350dp</dimen>
+    <dimen name="select_group_dialog_height">500dp</dimen>
+    <dimen name="select_group_item_height">80dp</dimen>
+    <dimen name="select_group_item_name_height">65dp</dimen>
+    <dimen name="select_group_item_line_margin_horizontal">40dp</dimen>
+
+    <!--**********************************  计时器  **********************************-->
+
+
+    <!--**********************************  聊天室  **********************************-->
+    <dimen name="chat_room_controller_button_width">330dp</dimen>
+    <dimen name="chat_room_controller_button_height">50dp</dimen>
+    <dimen name="chat_room_controller_edit_width">330dp</dimen>
+    <dimen name="chat_room_controller_edit_height">50dp</dimen>
+    <dimen name="voice_start_record_up_cancel_layout_size">100dp</dimen>
+    <dimen name="voice_start_record_up_cancel_image_size">45dp</dimen>
+    <dimen name="voice_wave_view_width">270dp</dimen>
+    <dimen name="voice_wave_view_height">85dp</dimen>
+    <dimen name="chat_room_send_content_button_width">72dp</dimen>
+    <dimen name="chat_room_send_content_button_height">42dp</dimen>
+    <dimen name="chat_room_select_iv_size">35dp</dimen>
+
+    <!--通用dp-->
+
+    <dimen name="chronograph_start_button_width">260dp</dimen>
+    <dimen name="chronograph_start_button_height">100dp</dimen>
+    <dimen name="chronograph_start_button_icon_size">55dp</dimen>
+    <dimen name="chronograph_time_tv_margin_top">390dp</dimen>
+    <dimen name="chronograph_recycler_margin_top">230dp</dimen>
+    <dimen name="chronograph_recycler_margin_bottom">185dp</dimen>
+    <dimen name="chronograph_controller_root_layout_height">170dp</dimen>
+    <dimen name="chronograph_controller_layout_width">400dp</dimen>
+    <dimen name="chronograph_controller_layout_height">100dp</dimen>
+    <dimen name="chronograph_controller_button_size">40dp</dimen>
+    <dimen name="chronograph_controller_button_icon_size">90dp</dimen>
+    <dimen name="chronograph_time_tv_translate_y">260dp</dimen>
+    <dimen name="chronograph_adapter_item_height">40dp</dimen>
 </resources>

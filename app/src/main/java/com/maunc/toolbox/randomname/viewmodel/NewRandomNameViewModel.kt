@@ -14,8 +14,8 @@ import com.maunc.base.ui.BaseModel
 import com.maunc.base.ui.BaseViewModel
 import com.maunc.base.ui.launch
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
-import com.maunc.toolbox.commonbase.constant.THREE_DELAY_MILLIS
+import com.maunc.base.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.THREE_DELAY_MILLIS
 import com.maunc.toolbox.commonbase.database.randomNameDao
 import com.maunc.toolbox.randomname.constant.DELAY_UPDATE_LAYOUT
 import com.maunc.toolbox.randomname.database.table.RandomNameData
@@ -29,7 +29,7 @@ class NewRandomNameViewModel : BaseViewModel<BaseModel>() {
     var showDeleteEditIcon = MutableLiveData(false)
     var showInputTips = MutableLiveData(false)
     var inputTips = MutableLiveData(GLOBAL_NONE_STRING)
-    var nameLimitTipsTextColor = MutableLiveData(obtainColor(R.color.red))
+    var nameLimitTipsTextColor = MutableLiveData(obtainColor(com.maunc.base.R.color.red))
     var newRandomName = MutableLiveData(GLOBAL_NONE_STRING)
     var newRandomNameToGroup = MutableLiveData(GLOBAL_NONE_STRING)
     var newRandomNameSuccess = MutableLiveData(false)
@@ -42,7 +42,7 @@ class NewRandomNameViewModel : BaseViewModel<BaseModel>() {
     fun initiateCreateNewNameWithGroupEvent() {
         if (newRandomName.value!!.isEmpty()) {
             handleShowTipsEvent(
-                obtainString(R.string.new_name_with_group_edit_none_tips_text), false
+                obtainString(com.maunc.base.R.string.new_name_with_group_edit_none_tips_text), false
             )
             return
         }
@@ -54,7 +54,7 @@ class NewRandomNameViewModel : BaseViewModel<BaseModel>() {
         }, {
             it?.let {
                 handleShowTipsEvent(
-                    obtainString(R.string.new_name_with_group_edit_exist_tips_text), false
+                    obtainString(com.maunc.base.R.string.new_name_with_group_edit_exist_tips_text), false
                 )
             } ?: createNewNameWithGroup()
         })
@@ -88,9 +88,9 @@ class NewRandomNameViewModel : BaseViewModel<BaseModel>() {
                 handleShowTipsEvent(
                     if (success) {
                         whetherDataHasChange.value = true
-                        obtainString(R.string.new_name_with_group_edit_success_tips_text)
+                        obtainString(com.maunc.base.R.string.new_name_with_group_edit_success_tips_text)
                     } else {
-                        obtainString(R.string.new_name_with_group_edit_error_tips_text)
+                        obtainString(com.maunc.base.R.string.new_name_with_group_edit_error_tips_text)
                     }, success
                 )
             }
@@ -106,9 +106,9 @@ class NewRandomNameViewModel : BaseViewModel<BaseModel>() {
 
     fun handleTipsTextColor(isSuccess: Boolean) {
         nameLimitTipsTextColor.value = if (isSuccess) {
-            obtainColor(R.color.green_75)
+            obtainColor(com.maunc.base.R.color.green_75)
         } else {
-            obtainColor(R.color.red)
+            obtainColor(com.maunc.base.R.color.red)
         }
     }
 

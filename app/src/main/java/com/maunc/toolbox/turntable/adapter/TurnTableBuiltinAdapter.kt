@@ -32,9 +32,9 @@ class TurnTableBuiltinAdapter :
             mDataBind.itemTurnTableBuiltinGroupNameRecycler.visibleOrGone(item.turnTableGroupData.isExpand)
             mDataBind.itemSelectExpandIv.setImageResource(
                 if (item.turnTableGroupData.isExpand) {
-                    R.drawable.icon_group_expand_yes
+                    com.maunc.base.R.drawable.icon_group_expand_yes
                 } else {
-                    R.drawable.icon_group_expand_no
+                    com.maunc.base.R.drawable.icon_group_expand_no
                 }
             )
         }

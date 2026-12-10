@@ -10,7 +10,7 @@ import com.maunc.base.ext.toastShort
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
+import com.maunc.base.constant.COMMON_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.commonbase.utils.obtainMMKV
 import com.maunc.toolbox.commonbase.utils.turnTableAnimSoundEffect
@@ -24,10 +24,10 @@ class TurnTableSettingActivity :
 
     private val deleteTipsDialog by lazy {
         CommonDialog().setTitle(
-            obtainString(R.string.turn_table_setting_delete_all_tv)
+            obtainString(com.maunc.base.R.string.turn_table_setting_delete_all_tv)
         ).setSureListener {
             mViewModel.deleteAllData {
-                toastShort(obtainString(R.string.common_tips_delete_success))
+                toastShort(obtainString(com.maunc.base.R.string.common_tips_delete_success))
             }
         }
     }
@@ -67,7 +67,7 @@ class TurnTableSettingActivity :
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.turn_table_title_setting_tv)
+            obtainString(com.maunc.base.R.string.turn_table_title_setting_tv)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

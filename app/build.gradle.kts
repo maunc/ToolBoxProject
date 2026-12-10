@@ -11,6 +11,10 @@ var propertyNameVersionCodeKey = "versionCode"
 var propertyNameVersionNameKey = "versionName"
 var jvmTargetVersion = "1.8"
 
+val isRunDeviceMsg = providers.gradleProperty("isRunDeviceMsg").map(String::toBoolean).getOrElse(false)
+val isRunChronograph = providers.gradleProperty("isRunChronograph").map(String::toBoolean).getOrElse(false)
+val isRunFFmpeg = providers.gradleProperty("isRunFFmpeg").map(String::toBoolean).getOrElse(false)
+
 android {
     signingConfigs {
         create("release") {
@@ -25,6 +29,9 @@ android {
 
     defaultConfig {
         applicationId = applicationIdString
+        buildConfigField("boolean", "IS_RUN_DEVICE_MSG", isRunDeviceMsg.toString())
+        buildConfigField("boolean", "IS_RUN_CHRONOGRAPH", isRunChronograph.toString())
+        buildConfigField("boolean", "IS_RUN_FFMPEG", isRunFFmpeg.toString())
         //读取的是项目下的libs.versions.toml文件
         minSdk = libs.versions.minSdkVersion.get().toInt()
         targetSdk = libs.versions.targetSdkVersion.get().toInt()
@@ -121,11 +128,13 @@ android {
 dependencies {
 
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar", "*.aar"))))
-    if (!providers.gradleProperty("isRunChronograph").map(String::toBoolean).getOrElse(false)) {
+    if (!isRunChronograph) {
         implementation(project(":chronograph_app"))
     }
-    implementation(project(":library_router"))
-    if (!providers.gradleProperty("isRunDeviceMsg").map(String::toBoolean).getOrElse(false)) {
+    if (!isRunFFmpeg) {
+        implementation(project(":ffmpeg_app"))
+    }
+    if (!isRunDeviceMsg) {
         implementation(project(":devicemsg_app"))
     }
     implementation(libs.arouter.api)
@@ -139,6 +148,7 @@ dependencies {
     implementation(project(":library_ffmpeg"))
     implementation(project(":library_usb_manager"))
     implementation(project(":library_ftp_server"))
+    implementation(project(":library_router"))
 
     implementation(libs.ext.room.ktx)
     implementation(libs.ext.room.runtime)

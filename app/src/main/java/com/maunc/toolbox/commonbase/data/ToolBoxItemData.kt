@@ -15,7 +15,7 @@ import com.maunc.toolbox.R
 data class ToolBoxItemData(
     @PrimaryKey
     val itemType: Int = -1,
-    val itemTitle: String = obtainString(R.string.functions_are_under_development),
+    val itemTitle: String = obtainString(com.maunc.base.R.string.functions_are_under_development),
     var itemSort: Int = 0,
 ) {
     companion object {

@@ -12,7 +12,7 @@ import com.maunc.base.ext.obtainString
 import com.maunc.base.ext.toast
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.COMMON_EDIT_DATA_DIALOG
+import com.maunc.base.constant.COMMON_EDIT_DATA_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.base.ui.dialog.CommonEditDataDialog
 import com.maunc.base.utils.PixelCopyUtils
@@ -62,14 +62,14 @@ class SignatureCanvasMainActivity :
             .setPrefixString(SAVE_SIGNATURE_CANVAS_FILENAME_PREFIX)
             .setSureListener { fileName ->
                 if (fileName.isEmpty()) {
-                    toast(getString(R.string.common_dialog_edit_data_tips))
+                    toast(getString(com.maunc.base.R.string.common_dialog_edit_data_tips))
                     return@setSureListener
                 }
                 PixelCopyUtils.createBitmapFromView(
                     window, mDatabind.signatureCanvasView
                 ) { bitmap, result ->
                     if (!result || bitmap == null) {
-                        toast(getString(R.string.signature_canvas_setting_save_file_error))
+                        toast(getString(com.maunc.base.R.string.signature_canvas_setting_save_file_error))
                         return@createBitmapFromView
                     }
                     val saveBitmapGalleryResult = PixelCopyUtils.saveBitmapGallery(
@@ -78,9 +78,9 @@ class SignatureCanvasMainActivity :
                         saveFileName = fileName
                     )
                     if (saveBitmapGalleryResult) {
-                        toast(getString(R.string.signature_canvas_setting_save_file_success))
+                        toast(getString(com.maunc.base.R.string.signature_canvas_setting_save_file_success))
                     } else {
-                        toast(getString(R.string.signature_canvas_setting_save_file_error))
+                        toast(getString(com.maunc.base.R.string.signature_canvas_setting_save_file_error))
                     }
                 }
             }
@@ -88,7 +88,7 @@ class SignatureCanvasMainActivity :
 
     private val signatureCanvasClearDialog by lazy {
         CommonDialog()
-            .setTitle(obtainString(R.string.signature_canvas_clear_tips))
+            .setTitle(obtainString(com.maunc.base.R.string.signature_canvas_clear_tips))
             .setSureListener {
                 mDatabind.signatureCanvasView.clearCanvas()
             }
@@ -121,11 +121,11 @@ class SignatureCanvasMainActivity :
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.signatureCanvasMainViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.signature_canvas_title)
+            obtainString(com.maunc.base.R.string.signature_canvas_title)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_setting)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_setting)
         mDatabind.commonToolBar.commonToolBarCompatButton.clickScale {
             signatureCanvasActivityResult.launch(obtainActivityIntent(SignatureCanvasSettingActivity::class.java))
         }

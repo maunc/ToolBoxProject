@@ -29,13 +29,13 @@ const val CHAT_ROOM_RECORD_TYPE = 2
 /**
  * 输入框高度enum
  */
-var EDIT_NONE_LINE = obtainDimens(R.dimen.dp_50)
-var EDIT_ONE_LINE = obtainDimens(R.dimen.dp_80)
-var EDIT_TWO_LINE = obtainDimens(R.dimen.dp_110)
-var EDIT_THREE_LINE = obtainDimens(R.dimen.dp_140)
-var EDIT_FOUR_LINE = obtainDimens(R.dimen.dp_170)
-var EDIT_FIVE_LINE = obtainDimens(R.dimen.dp_200)
-var EDIT_SIX_LINE = obtainDimens(R.dimen.dp_230)
+var EDIT_NONE_LINE = obtainDimens(com.maunc.base.R.dimen.dp_50)
+var EDIT_ONE_LINE = obtainDimens(com.maunc.base.R.dimen.dp_80)
+var EDIT_TWO_LINE = obtainDimens(com.maunc.base.R.dimen.dp_110)
+var EDIT_THREE_LINE = obtainDimens(com.maunc.base.R.dimen.dp_140)
+var EDIT_FOUR_LINE = obtainDimens(com.maunc.base.R.dimen.dp_170)
+var EDIT_FIVE_LINE = obtainDimens(com.maunc.base.R.dimen.dp_200)
+var EDIT_SIX_LINE = obtainDimens(com.maunc.base.R.dimen.dp_230)
 
 //只能选择一张照片发送
 const val SEND_IMAGE_MAX_NUM = 3

@@ -8,7 +8,7 @@ import com.maunc.base.ui.BaseViewModel
 import com.maunc.base.ui.launch
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.commonbase.database.turnTableDataDao
 import com.maunc.toolbox.commonbase.utils.SoundPlayerHelper
 import com.maunc.toolbox.commonbase.utils.TURN_TABLE_ANIM_SOUND_ID
@@ -38,7 +38,7 @@ class TurnTableMainViewModel : BaseViewModel<BaseModel>() {
     var turnTableAnimSelectContent = MutableLiveData(GLOBAL_NONE_STRING)
 
     fun initViewModelConfig() {
-        soundPlayer.loadSound(R.raw.turn_table_anim_sound, TURN_TABLE_ANIM_SOUND_ID)
+        soundPlayer.loadSound(com.maunc.base.R.raw.turn_table_anim_sound, TURN_TABLE_ANIM_SOUND_ID)
     }
 
     fun initSelectTurnTableData() {

@@ -49,7 +49,7 @@ class FtpServerFragment : BaseFragment<FtpServerViewModel, FragmentFtpServerBind
     override fun initView(savedInstanceState: Bundle?) {
         if (ftpServerManager.isServerRunning()) {
             mDatabind.ftpServerControllerTv.text =
-                obtainString(R.string.ftp_server_disconnect_text)
+                obtainString(com.maunc.base.R.string.ftp_server_disconnect_text)
             setKeepScreenOn(true)
         } else {
             setKeepScreenOn(false)
@@ -58,7 +58,7 @@ class FtpServerFragment : BaseFragment<FtpServerViewModel, FragmentFtpServerBind
             if (ftpServerManager.isServerRunning()) {
                 ftpServerManager.stopFtpServer()
                 mDatabind.ftpServerControllerTv.text =
-                    obtainString(R.string.ftp_server_connect_text)
+                    obtainString(com.maunc.base.R.string.ftp_server_connect_text)
                 mDatabind.ftpServerControllerStatusText.text = "已断开连接"
                 setKeepScreenOn(false)
                 return@clickScale
@@ -76,12 +76,12 @@ class FtpServerFragment : BaseFragment<FtpServerViewModel, FragmentFtpServerBind
             }
             mDatabind.ftpServerControllerStatusText.text = "创建连接成功!\n地址:${message}"
             mDatabind.ftpServerControllerTv.text =
-                obtainString(R.string.ftp_server_disconnect_text)
+                obtainString(com.maunc.base.R.string.ftp_server_disconnect_text)
             setKeepScreenOn(true)
         }
         mDatabind.ftpServerConfigTv.clickScale {
             if (ftpServerManager.isServerRunning()) {
-                toast(obtainString(R.string.ftp_server_disconnect_tips_text))
+                toast(obtainString(com.maunc.base.R.string.ftp_server_disconnect_tips_text))
                 return@clickScale
             }
             ftpServerConfigActivityResult.launch(

@@ -5,7 +5,7 @@ import com.maunc.base.ext.loge
 import com.maunc.base.ui.BaseModel
 import com.maunc.base.ui.BaseViewModel
 import com.maunc.base.ui.launch
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.commonbase.database.turnTableDataDao
 import com.maunc.toolbox.turntable.adapter.TurnTableEditDataAdapter
 import com.maunc.toolbox.turntable.constant.editDataToStringList

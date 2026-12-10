@@ -51,3 +51,5 @@ include(":library_router")
 
 include(":devicemsg_app")
 include(":chronograph_app")
+
+include(":ffmpeg_app")

@@ -22,11 +22,11 @@ class FtpRemoteFilePathGuideAdapter :
             val isLast = holder.bindingAdapterPosition == data.size - 1
             itemFtpRemoteFilePathGuideArrow.visibleOrGone(!isLast)
             itemFtpRemoteFilePathGuideTv.setTextColor(
-                if (isLast) obtainColor(R.color.white) else obtainColor(R.color.black)
+                if (isLast) obtainColor(com.maunc.base.R.color.white) else obtainColor(com.maunc.base.R.color.black)
             )
             itemFtpRemoteFilePathGuideTv.setBackgroundDrawable(
-                if (isLast) obtainDrawable(R.drawable.bg_radius_24_blue)
-                else obtainDrawable(R.drawable.bg_radius_24_f2f2f2)
+                if (isLast) obtainDrawable(com.maunc.base.R.drawable.bg_radius_24_blue)
+                else obtainDrawable(com.maunc.base.R.drawable.bg_radius_24_f2f2f2)
             )
         }
     }

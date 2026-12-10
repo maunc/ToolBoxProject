@@ -124,7 +124,7 @@ class RandomSettingAdapter : BaseMultiItemQuickAdapter<RandomSettingData, BaseVi
         val expandIv = haveView.findViewById<ImageView>(R.id.item_random_setting_expand_iv)
         moreLayout.visibleOrGone(item.isExpand)
         expandIv.setImageResource(
-            if (item.isExpand) R.drawable.icon_group_expand_yes else R.drawable.icon_group_expand_no
+            if (item.isExpand) com.maunc.base.R.drawable.icon_group_expand_yes else com.maunc.base.R.drawable.icon_group_expand_no
         )
         val baseSettingView = haveView.findViewById<RelativeLayout>(R.id.item_random_setting_tab)
         baseSettingView.setOnClickListener {
@@ -189,7 +189,7 @@ class RandomSettingAdapter : BaseMultiItemQuickAdapter<RandomSettingData, BaseVi
                 val resultTextSizeTv =
                     haveView.findViewById<TextView>(R.id.item_random_setting_size_tv)
                 resultTextSizeTv.text = "${
-                    obtainString(R.string.random_setting_current_result_text_size_text)
+                    obtainString(com.maunc.base.R.string.random_setting_current_result_text_size_text)
                 }:$resultTextSize"
                 val resultTextSizeTipsTv =
                     haveView.findViewById<TextView>(R.id.item_random_setting_tips_tv)
@@ -202,7 +202,7 @@ class RandomSettingAdapter : BaseMultiItemQuickAdapter<RandomSettingData, BaseVi
                     progress = resultTextSize
                     addSeekBarListener(onProgressChanged = { seekBar, progress, fromUser ->
                         resultTextSizeTv.text = "${
-                            obtainString(R.string.random_setting_current_result_text_size_text)
+                            obtainString(com.maunc.base.R.string.random_setting_current_result_text_size_text)
                         }:$progress"
                     }, onStopTrackingTouch = { seekBar ->
                         seekBar?.let {
@@ -227,21 +227,21 @@ class RandomSettingAdapter : BaseMultiItemQuickAdapter<RandomSettingData, BaseVi
                     RANDOM_NOW -> {
                         radioGroup.check(radioButtonNow.id)
                         randomTypeTipsTv.text = obtainString(
-                            R.string.random_setting_select_random_type_now_tips_text
+                            com.maunc.base.R.string.random_setting_select_random_type_now_tips_text
                         )
                     }
 
                     RANDOM_AUTO -> {
                         radioGroup.check(radioButtonAuto.id)
                         randomTypeTipsTv.text = obtainString(
-                            R.string.random_setting_select_random_type_auto_tips_text
+                            com.maunc.base.R.string.random_setting_select_random_type_auto_tips_text
                         )
                     }
 
                     RANDOM_MANUAL -> {
                         radioGroup.check(radioButtonManual.id)
                         randomTypeTipsTv.text = obtainString(
-                            R.string.random_setting_select_random_type_manual_tips_text
+                            com.maunc.base.R.string.random_setting_select_random_type_manual_tips_text
                         )
                     }
                 }
@@ -251,21 +251,21 @@ class RandomSettingAdapter : BaseMultiItemQuickAdapter<RandomSettingData, BaseVi
                     when (checkedId) {
                         radioButtonNow.id -> {
                             randomTypeTipsTv.text = obtainString(
-                                R.string.random_setting_select_random_type_now_tips_text
+                                com.maunc.base.R.string.random_setting_select_random_type_now_tips_text
                             )
                             onRandomSettingEventListener?.configRunRandomType(RANDOM_NOW)
                         }
 
                         radioButtonAuto.id -> {
                             randomTypeTipsTv.text = obtainString(
-                                R.string.random_setting_select_random_type_auto_tips_text
+                                com.maunc.base.R.string.random_setting_select_random_type_auto_tips_text
                             )
                             onRandomSettingEventListener?.configRunRandomType(RANDOM_AUTO)
                         }
 
                         radioButtonManual.id -> {
                             randomTypeTipsTv.text = obtainString(
-                                R.string.random_setting_select_random_type_manual_tips_text
+                                com.maunc.base.R.string.random_setting_select_random_type_manual_tips_text
                             )
                             onRandomSettingEventListener?.configRunRandomType(RANDOM_MANUAL)
                         }

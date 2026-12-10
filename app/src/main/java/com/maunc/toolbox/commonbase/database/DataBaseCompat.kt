@@ -4,7 +4,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import com.maunc.base.BaseApp
-import com.maunc.toolbox.commonbase.constant.DATA_BASE_NAME
+import com.maunc.base.constant.DATA_BASE_NAME
 import com.maunc.toolbox.commonbase.data.ToolBoxItemDao
 import com.maunc.toolbox.commonbase.data.ToolBoxItemData
 import com.maunc.toolbox.randomname.database.dao.RandomNameDao

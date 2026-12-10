@@ -26,7 +26,7 @@ class NewRandomNameActivity :
     private var mGroupName: String? = null
 
     override fun initView(savedInstanceState: Bundle?) {
-        enterActivityAnim(R.anim.enter_new_data_page_anim)
+        enterActivityAnim(com.maunc.base.R.anim.enter_new_data_page_anim)
         mGroupName = intent?.extras?.getString(GROUP_NAME_EXTRA)
         mDatabind.newNameWithGroupViewModel = mViewModel
         mViewModel.newRandomNameToGroup.value = mGroupName
@@ -47,13 +47,13 @@ class NewRandomNameActivity :
             mViewModel.initiateCreateNewNameWithGroupEvent()
         }
         mDatabind.newNameWithGroupEdit.spaceProhibitedInput {
-            mViewModel.inputTips.value = getString(R.string.new_group_edit_no_space_tips_text)
+            mViewModel.inputTips.value = getString(com.maunc.base.R.string.new_group_edit_no_space_tips_text)
             mViewModel.showInputTips.value = true
         }
         mDatabind.newNameWithGroupEdit.addEditTextListener(afterTextChanged = { editStr ->
             mViewModel.showDeleteEditIcon.value = editStr.isNotEmpty()
             mViewModel.inputTips.value =
-                getString(R.string.new_name_with_group_edit_max_tips_text)
+                getString(com.maunc.base.R.string.new_name_with_group_edit_max_tips_text)
             mViewModel.showInputTips.value = editStr.length >= mViewModel.newNameEditMaxNum
             mViewModel.handleTipsTextColor(editStr.length < mViewModel.newNameEditMaxNum)
             mViewModel.newRandomName.value = editStr
@@ -76,7 +76,7 @@ class NewRandomNameActivity :
             intent = obtainIntentPutData(mutableMapOf<String, Any>().apply {
                 put(WHETHER_DATA_HAS_CHANGE, mViewModel.whetherDataHasChange.value!!)
             }),
-            exitAnim = R.anim.exit_new_data_page_anim
+            exitAnim = com.maunc.base.R.anim.exit_new_data_page_anim
         )
     }
 

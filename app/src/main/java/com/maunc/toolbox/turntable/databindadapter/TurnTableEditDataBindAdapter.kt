@@ -8,7 +8,7 @@ import androidx.core.view.updateLayoutParams
 import androidx.databinding.BindingAdapter
 import com.maunc.base.ext.obtainString
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.ONE_DELAY_MILLIS
+import com.maunc.base.constant.ONE_DELAY_MILLIS
 
 object TurnTableEditDataBindAdapter {
 
@@ -32,6 +32,6 @@ object TurnTableEditDataBindAdapter {
         textView: AppCompatTextView,
         currentSize: Int,
     ) {
-        textView.text = "${obtainString(R.string.turn_table_new_save_data_tv)}(${currentSize}项)"
+        textView.text = "${obtainString(com.maunc.base.R.string.turn_table_new_save_data_tv)}(${currentSize}项)"
     }
 }

@@ -42,7 +42,7 @@ class PushBoxSettingActivity :
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.push_box_setting_text)
+            obtainString(com.maunc.base.R.string.push_box_setting_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

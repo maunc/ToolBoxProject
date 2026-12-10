@@ -146,7 +146,7 @@ class ChronographMainViewModel : BaseViewModel<BaseModel>() {
             endScale = 0.7f,
             view = textView,
             startTranslationY = 0f,
-            endTranslationY = -obtainDimensFloat(R.dimen.chronograph_time_tv_translate_y)
+            endTranslationY = -obtainDimensFloat(com.maunc.base.R.dimen.chronograph_time_tv_translate_y)
         )
         recyclerView.animateToAlpha(
             startAlpha = 0f,
@@ -163,7 +163,7 @@ class ChronographMainViewModel : BaseViewModel<BaseModel>() {
             startScale = 0.7f,
             endScale = 1f,
             view = textView,
-            startTranslationY = -obtainDimensFloat(R.dimen.chronograph_time_tv_translate_y),
+            startTranslationY = -obtainDimensFloat(com.maunc.base.R.dimen.chronograph_time_tv_translate_y),
             endTranslationY = 0f
         )
         recyclerView.animateToAlpha(
@@ -181,7 +181,7 @@ class ChronographMainViewModel : BaseViewModel<BaseModel>() {
         startScale: Float = 1f,
         endScale: Float = 0.7f,
         startTranslationY: Float = 0f,
-        endTranslationY: Float = -obtainDimensFloat(R.dimen.chronograph_time_tv_translate_y),
+        endTranslationY: Float = -obtainDimensFloat(com.maunc.base.R.dimen.chronograph_time_tv_translate_y),
         time: Long = 200,
     ) {
         val scaleXAnimator = ObjectAnimator.ofFloat(

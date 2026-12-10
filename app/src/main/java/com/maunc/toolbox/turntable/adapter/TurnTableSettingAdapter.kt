@@ -58,7 +58,7 @@ class TurnTableSettingAdapter : BaseMultiItemQuickAdapter<TurnTableSettingData, 
         val expandIv = haveView.findViewById<ImageView>(R.id.item_turn_table_setting_expand_iv)
         moreLayout.visibleOrGone(item.isExpand)
         expandIv.setImageResource(
-            if (item.isExpand) R.drawable.icon_group_expand_yes else R.drawable.icon_group_expand_no
+            if (item.isExpand) com.maunc.base.R.drawable.icon_group_expand_yes else com.maunc.base.R.drawable.icon_group_expand_no
         )
         val baseSettingView =
             haveView.findViewById<RelativeLayout>(R.id.item_turn_table_setting_tab)

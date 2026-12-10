@@ -47,17 +47,17 @@ import com.maunc.toolbox.chatroom.constant.TEXT_SEND_TIME_DATA_EXTRA
 import com.maunc.toolbox.chatroom.data.ChatImageData
 import com.maunc.toolbox.chatroom.data.ChatRecordData
 import com.maunc.toolbox.chatroom.viewmodel.ChatRoomViewModel
-import com.maunc.toolbox.commonbase.constant.ARRAY_INDEX_ZERO
-import com.maunc.toolbox.commonbase.constant.FIVE_DELAY_MILLIS
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
-import com.maunc.toolbox.commonbase.constant.ONE_DELAY_MILLIS
-import com.maunc.toolbox.commonbase.constant.ONE_DELAY_S
+import com.maunc.base.constant.ARRAY_INDEX_ZERO
+import com.maunc.base.constant.FIVE_DELAY_MILLIS
+import com.maunc.base.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.ONE_DELAY_MILLIS
+import com.maunc.base.constant.ONE_DELAY_S
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.base.utils.KeyBroadUtils
 import com.maunc.base.utils.RequestPermissionHelper
 import com.maunc.base.utils.hasCameraPermission
 import com.maunc.base.utils.hasRecordAudioPermission
-import com.maunc.toolbox.commonbase.utils.obtainGlideEngin
+import com.maunc.base.utils.obtainGlideEngin
 import com.maunc.base.utils.startAppSystemSettingPage
 import com.maunc.toolbox.databinding.ActivityChatRoomBinding
 import java.io.File
@@ -95,11 +95,11 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
     private fun showPermissionForeverNotTips() {
         restoreOriginalStateView()
         CommonDialog().setTitle(
-            obtainString(R.string.permission_manual_request_text)
+            obtainString(com.maunc.base.R.string.permission_manual_request_text)
         ).setSureListener {
             startAppSystemSettingPage()
         }.setCancelListener {
-            toast(getString(R.string.permission_manual_request_text))
+            toast(getString(com.maunc.base.R.string.permission_manual_request_text))
         }.show(supportFragmentManager, AUDIO_PERMISSION_START_DIALOG)
     }
 
@@ -120,7 +120,7 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
             super.handleMessage(msg)
             when (msg.what) {
                 MESSAGE_FIRST_WELCOME_WHAT -> {
-                    chatDataAdapter.addChatBotTextItem(obtainString(R.string.chat_room_default_one_content_text))
+                    chatDataAdapter.addChatBotTextItem(obtainString(com.maunc.base.R.string.chat_room_default_one_content_text))
                 }
 
                 MESSAGE_AUDIO_CURRENT_TIME_WHAT -> {
@@ -131,7 +131,7 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
     }
 
     private fun sendFirstWelcomeMsg() {
-        chatDataAdapter.addChatNoneItem(getString(R.string.chat_room_welcome_text))
+        chatDataAdapter.addChatNoneItem(getString(com.maunc.base.R.string.chat_room_welcome_text))
         chatRoomHandler.sendEmptyMessageDelayed(
             MESSAGE_FIRST_WELCOME_WHAT,
             FIVE_DELAY_MILLIS
@@ -174,7 +174,7 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
         mDatabind.chatRoomViewModel = mViewModel
         mDatabind.chatDataAdapter = chatDataAdapter
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            getString(R.string.tool_box_item_chat_room_text)
+            getString(com.maunc.base.R.string.tool_box_item_chat_room_text)
         mViewModel.createVoiceRecordConfig()
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
@@ -190,8 +190,8 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
         }
         /*val frameAnimHelper = FrameAnimHelper(
             mDatabind.chatRoomEmIv,
-            R.array.array_voice_play_left_anim,
-            R.drawable.icon_voice_left_third,
+            com.maunc.base.R.array.array_voice_play_left_anim,
+            com.maunc.base.R.drawable.icon_voice_left_third,
             200,
             true
         )*/
@@ -459,26 +459,26 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
             CONTROLLER_SURE_VIEW -> {
                 if (animType == ENLARGE_ANIM) {
                     mDatabind.voiceRecordUpSureBg.animateSetWidthAndHeight(
-                        targetWidth = obtainDimens(R.dimen.dp_120),
-                        targetHeight = obtainDimens(R.dimen.dp_120)
+                        targetWidth = obtainDimens(com.maunc.base.R.dimen.dp_120),
+                        targetHeight = obtainDimens(com.maunc.base.R.dimen.dp_120)
                     ) {
                         action()
                         mDatabind.voiceRecordUpSureBg.setBackgroundResource(
-                            R.drawable.bg_oval_green
+                            com.maunc.base.R.drawable.bg_oval_green
                         )
-                        mDatabind.voiceRecordUpSureIcon.setTint(R.color.white)
+                        mDatabind.voiceRecordUpSureIcon.setTint(com.maunc.base.R.color.white)
                     }
                 }
                 if (animType == SHRINK_ANIM) {
                     mDatabind.voiceRecordUpSureBg.animateSetWidthAndHeight(
-                        targetWidth = obtainDimens(R.dimen.dp_100),
-                        targetHeight = obtainDimens(R.dimen.dp_100)
+                        targetWidth = obtainDimens(com.maunc.base.R.dimen.dp_100),
+                        targetHeight = obtainDimens(com.maunc.base.R.dimen.dp_100)
                     ) {
                         action()
                         mDatabind.voiceRecordUpSureBg.setBackgroundResource(
-                            R.drawable.bg_oval_gray
+                            com.maunc.base.R.drawable.bg_oval_gray
                         )
-                        mDatabind.voiceRecordUpSureIcon.setTint(R.color.black)
+                        mDatabind.voiceRecordUpSureIcon.setTint(com.maunc.base.R.color.black)
                     }
                 }
             }
@@ -486,26 +486,26 @@ class ChatRoomActivity : BaseActivity<ChatRoomViewModel, ActivityChatRoomBinding
             CONTROLLER_CANCEL_VIEW -> {
                 if (animType == ENLARGE_ANIM) {
                     mDatabind.voiceRecordUpCancelBg.animateSetWidthAndHeight(
-                        targetWidth = obtainDimens(R.dimen.dp_120),
-                        targetHeight = obtainDimens(R.dimen.dp_120)
+                        targetWidth = obtainDimens(com.maunc.base.R.dimen.dp_120),
+                        targetHeight = obtainDimens(com.maunc.base.R.dimen.dp_120)
                     ) {
                         action()
                         mDatabind.voiceRecordUpCancelBg.setBackgroundResource(
-                            R.drawable.bg_oval_red
+                            com.maunc.base.R.drawable.bg_oval_red
                         )
-                        mDatabind.voiceRecordUpCancelIcon.setTint(R.color.white)
+                        mDatabind.voiceRecordUpCancelIcon.setTint(com.maunc.base.R.color.white)
                     }
                 }
                 if (animType == SHRINK_ANIM) {
                     mDatabind.voiceRecordUpCancelBg.animateSetWidthAndHeight(
-                        targetWidth = obtainDimens(R.dimen.dp_100),
-                        targetHeight = obtainDimens(R.dimen.dp_100)
+                        targetWidth = obtainDimens(com.maunc.base.R.dimen.dp_100),
+                        targetHeight = obtainDimens(com.maunc.base.R.dimen.dp_100)
                     ) {
                         action()
                         mDatabind.voiceRecordUpCancelBg.setBackgroundResource(
-                            R.drawable.bg_oval_gray
+                            com.maunc.base.R.drawable.bg_oval_gray
                         )
-                        mDatabind.voiceRecordUpCancelIcon.setTint(R.color.black)
+                        mDatabind.voiceRecordUpCancelIcon.setTint(com.maunc.base.R.color.black)
                     }
                 }
             }

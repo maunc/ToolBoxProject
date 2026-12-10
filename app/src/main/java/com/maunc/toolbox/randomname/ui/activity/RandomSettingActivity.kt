@@ -9,7 +9,7 @@ import com.maunc.base.ext.toastShort
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
+import com.maunc.base.constant.COMMON_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.commonbase.utils.obtainMMKV
 import com.maunc.toolbox.commonbase.utils.randomEnumCountEnableType
@@ -36,10 +36,10 @@ class RandomSettingActivity : BaseActivity<RandomSettingViewModel, ActivityRando
 
     private val deleteTipsDialog by lazy {
         CommonDialog().setTitle(
-            obtainString(R.string.random_setting_random_delete_all_data_text)
+            obtainString(com.maunc.base.R.string.random_setting_random_delete_all_data_text)
         ).setSureListener {
             mViewModel.deleteAllData {
-                toastShort(obtainString(R.string.common_tips_delete_success))
+                toastShort(obtainString(com.maunc.base.R.string.common_tips_delete_success))
             }
         }
     }
@@ -112,7 +112,7 @@ class RandomSettingActivity : BaseActivity<RandomSettingViewModel, ActivityRando
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.randomSettingViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.random_setting_text)
+            obtainString(com.maunc.base.R.string.random_setting_text)
         mDatabind.commonToolBar.commonToolBarBackButton.setOnClickListener {
             baseFinishCurrentActivity()
         }

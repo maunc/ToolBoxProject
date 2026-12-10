@@ -29,11 +29,11 @@ class PushBoxGradleAdapter :
         holder.dataBinding?.let { mDataBind ->
             if (selectIndex == holder.bindingAdapterPosition) {
                 mDataBind.itemPushBoxGradleTv.setBackgroundDrawable(
-                    obtainDrawable(R.drawable.stroke_blue_bg_white_radius_12)
+                    obtainDrawable(com.maunc.base.R.drawable.stroke_blue_bg_white_radius_12)
                 )
             } else {
                 mDataBind.itemPushBoxGradleTv.setBackgroundDrawable(
-                    obtainDrawable(R.drawable.stroke_black_bg_white_radius_12)
+                    obtainDrawable(com.maunc.base.R.drawable.stroke_black_bg_white_radius_12)
                 )
             }
             mDataBind.itemPushBoxGradleTv.text = "${item.index + 1}"

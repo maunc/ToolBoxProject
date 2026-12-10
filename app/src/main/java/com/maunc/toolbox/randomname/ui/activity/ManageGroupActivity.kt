@@ -14,7 +14,7 @@ import com.maunc.base.ext.obtainActivityIntentPutData
 import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
+import com.maunc.base.constant.COMMON_DIALOG
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityManageGroupBinding
 import com.maunc.toolbox.randomname.adapter.ManageGroupAdapter
@@ -68,7 +68,7 @@ class ManageGroupActivity : BaseActivity<ManageGroupViewModel, ActivityManageGro
                 val randomNameWithGroup = data[pos]
                 CommonDialog().setTitle(
                     String.format(
-                        obtainString(R.string.manage_delete_tips_text),
+                        obtainString(com.maunc.base.R.string.manage_delete_tips_text),
                         randomNameWithGroup.randomNameGroup.groupName
                     )
                 ).setSureListener {
@@ -90,7 +90,7 @@ class ManageGroupActivity : BaseActivity<ManageGroupViewModel, ActivityManageGro
             manageGroupActivityResult.launch(obtainActivityIntent(NewRandomGroupActivity::class.java))
         }
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.manage_group_page_title_text)
+            obtainString(com.maunc.base.R.string.manage_group_page_title_text)
         mDatabind.manageGroupNewGroupTv.clickScale {
             manageGroupActivityResult.launch(obtainActivityIntent(NewRandomGroupActivity::class.java))
         }

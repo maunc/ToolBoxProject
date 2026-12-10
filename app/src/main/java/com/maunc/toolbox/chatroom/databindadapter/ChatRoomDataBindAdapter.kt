@@ -44,17 +44,17 @@ object ChatRoomDataBindAdapter {
     fun handleRecordButton(textView: TextView, recordStatus: Int) {
         when (recordStatus) {
             RECORD_VIEW_STATUS_DOWN, RECORD_VIEW_STATUS_MOVE_CANCEL_DONE -> {
-                textView.text = obtainString(R.string.voice_record_up_tips)
-                textView.setBackgroundResource(R.drawable.bg_radius_12_white_50)
+                textView.text = obtainString(com.maunc.base.R.string.voice_record_up_tips)
+                textView.setBackgroundResource(com.maunc.base.R.drawable.bg_radius_12_white_50)
             }
 
             RECORD_VIEW_STATUS_UP -> {
-                textView.text = obtainString(R.string.voice_record_down_tips)
-                textView.setBackgroundResource(R.drawable.bg_radius_12_white)
+                textView.text = obtainString(com.maunc.base.R.string.voice_record_down_tips)
+                textView.setBackgroundResource(com.maunc.base.R.drawable.bg_radius_12_white)
             }
 
             RECORD_VIEW_STATUS_MOVE_CANCEL -> {
-                textView.text = obtainString(R.string.voice_record_up_cancel_tips)
+                textView.text = obtainString(com.maunc.base.R.string.voice_record_up_cancel_tips)
             }
         }
     }
@@ -68,11 +68,11 @@ object ChatRoomDataBindAdapter {
         voiceWaveView.apply {
             when (recordStatus) {
                 RECORD_VIEW_STATUS_UP, RECORD_VIEW_STATUS_MOVE_CANCEL_DONE -> {
-                    lineColor = obtainColor(R.color.blue)
+                    lineColor = obtainColor(com.maunc.base.R.color.blue)
                 }
 
                 RECORD_VIEW_STATUS_MOVE_CANCEL -> {
-                    lineColor = obtainColor(R.color.red)
+                    lineColor = obtainColor(com.maunc.base.R.color.red)
                 }
             }
         }
@@ -146,8 +146,8 @@ object ChatRoomDataBindAdapter {
     @BindingAdapter(value = ["handleChatRoomSelectIv"], requireAll = false)
     fun handleChatRoomSelectIv(view: ImageView, type: Int) {
         when (type) {
-            CHAT_ROOM_TEXT_TYPE -> view.setImageResource(R.drawable.icon_chat_room_check_record)
-            CHAT_ROOM_RECORD_TYPE -> view.setImageResource(R.drawable.icon_chat_room_check_text)
+            CHAT_ROOM_TEXT_TYPE -> view.setImageResource(com.maunc.base.R.drawable.icon_chat_room_check_record)
+            CHAT_ROOM_RECORD_TYPE -> view.setImageResource(com.maunc.base.R.drawable.icon_chat_room_check_text)
         }
     }
 
@@ -159,11 +159,11 @@ object ChatRoomDataBindAdapter {
     fun handleSendButtonEnable(textView: TextView, editString: String) {
         textView.isEnabled = editString.isNotEmpty()
         if (!textView.isEnabled) {
-            textView.background = obtainDrawable(R.drawable.chat_room_send_button_bg_not_enable)
-            textView.setTextColor(obtainColor(R.color.white_75))
+            textView.background = obtainDrawable(com.maunc.base.R.drawable.chat_room_send_button_bg_not_enable)
+            textView.setTextColor(obtainColor(com.maunc.base.R.color.white_75))
         } else {
-            textView.background = obtainDrawable(R.drawable.chat_room_send_button_bg_enable)
-            textView.setTextColor(obtainColor(R.color.white))
+            textView.background = obtainDrawable(com.maunc.base.R.drawable.chat_room_send_button_bg_enable)
+            textView.setTextColor(obtainColor(com.maunc.base.R.color.white))
         }
     }
 

@@ -15,7 +15,7 @@ import com.maunc.base.ui.BaseFragment
 import com.maunc.ftp.ConnectConfig
 import com.maunc.ftp.ftpConnectManager
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.databinding.FragmentFtpConnectBinding
 import com.maunc.toolbox.ftp.adapter.FtpConnectConfigAdapter
 import com.maunc.toolbox.ftp.adapter.FtpRemoteFileAdapter
@@ -109,7 +109,7 @@ class FtpConnectFragment : BaseFragment<FtpConnectViewModel, FragmentFtpConnectB
                     1 -> mViewModel.copyRemoteFileToLocal(item, deleteRemoteAfter = true)
                     2 -> mViewModel.deleteRemoteFile(item)
                 }
-            }.setNegativeButton(obtainString(R.string.common_dialog_cancel_text), null).show()
+            }.setNegativeButton(obtainString(com.maunc.base.R.string.common_dialog_cancel_text), null).show()
     }
 
     override fun initView(savedInstanceState: Bundle?) {

@@ -8,7 +8,7 @@ import com.maunc.toolbox.R
 
 class FtpServerViewModel : BaseViewModel<BaseModel>() {
     var currentPort = MutableLiveData(21210)
-    var currentUser = MutableLiveData(obtainString(R.string.ftp_server_default_use_text))
-    var currentPassWord = MutableLiveData(obtainString(R.string.ftp_server_default_pass_word_text))
-    var currentShareDir = MutableLiveData(obtainString(R.string.ftp_server_default_share_dir_text))
+    var currentUser = MutableLiveData(obtainString(com.maunc.base.R.string.ftp_server_default_use_text))
+    var currentPassWord = MutableLiveData(obtainString(com.maunc.base.R.string.ftp_server_default_pass_word_text))
+    var currentShareDir = MutableLiveData(obtainString(com.maunc.base.R.string.ftp_server_default_share_dir_text))
 }

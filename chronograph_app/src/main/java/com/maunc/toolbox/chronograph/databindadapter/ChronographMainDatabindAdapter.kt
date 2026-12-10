@@ -18,8 +18,8 @@ object ChronographMainDatabindAdapter {
     @BindingAdapter(value = ["handleControllerRightButton"], requireAll = false)
     fun handleControllerRightButton(imageView: ImageView, chronographStatus: Int) {
         when (chronographStatus) {
-            CHRONOGRAPH_STATUS_START -> imageView.setImageResource(R.drawable.icon_chronograph_start)
-            CHRONOGRAPH_STATUS_PAUSE -> imageView.setImageResource(R.drawable.icon_chronograph_stop)
+            CHRONOGRAPH_STATUS_START -> imageView.setImageResource(com.maunc.base.R.drawable.icon_chronograph_start)
+            CHRONOGRAPH_STATUS_PAUSE -> imageView.setImageResource(com.maunc.base.R.drawable.icon_chronograph_stop)
         }
     }
 
@@ -27,8 +27,8 @@ object ChronographMainDatabindAdapter {
     @BindingAdapter(value = ["handleControllerLeftButton"], requireAll = false)
     fun handleControllerLeftButton(imageView: ImageView, chronographStatus: Int) {
         when (chronographStatus) {
-            CHRONOGRAPH_STATUS_START -> imageView.setImageResource(R.drawable.icon_chronograph_rank)
-            CHRONOGRAPH_STATUS_PAUSE -> imageView.setImageResource(R.drawable.icon_chronograph_end)
+            CHRONOGRAPH_STATUS_START -> imageView.setImageResource(com.maunc.base.R.drawable.icon_chronograph_rank)
+            CHRONOGRAPH_STATUS_PAUSE -> imageView.setImageResource(com.maunc.base.R.drawable.icon_chronograph_end)
         }
     }
 

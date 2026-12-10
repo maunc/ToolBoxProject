@@ -78,7 +78,7 @@ class SignatureCanvasSettingAdapter :
         val expandIv = haveView.findViewById<ImageView>(R.id.item_canvas_setting_expand_iv)
         moreLayout.visibleOrGone(item.isExpand)
         expandIv.setImageResource(
-            if (item.isExpand) R.drawable.icon_group_expand_yes else R.drawable.icon_group_expand_no
+            if (item.isExpand) com.maunc.base.R.drawable.icon_group_expand_yes else com.maunc.base.R.drawable.icon_group_expand_no
         )
         haveView.findViewById<RelativeLayout>(R.id.item_canvas_setting_tab).setOnClickListener {
             val settingData = data[itemPosition]
@@ -92,7 +92,7 @@ class SignatureCanvasSettingAdapter :
                 val penWidthTv =
                     haveView.findViewById<TextView>(R.id.item_canvas_setting_pen_width_tv)
                 penWidthTv.text = "${
-                    obtainString(R.string.signature_canvas_setting_current_pen_width_text)
+                    obtainString(com.maunc.base.R.string.signature_canvas_setting_current_pen_width_text)
                 }:$storagePenWidth"
                 val settingPenWidthTips =
                     haveView.findViewById<TextView>(R.id.item_canvas_setting_pen_width_tips_tv)
@@ -103,7 +103,7 @@ class SignatureCanvasSettingAdapter :
                     progress = storagePenWidth
                     addSeekBarListener(onProgressChanged = { seekBar, progress, fromUser ->
                         penWidthTv.text = "${
-                            obtainString(R.string.signature_canvas_setting_current_pen_width_text)
+                            obtainString(com.maunc.base.R.string.signature_canvas_setting_current_pen_width_text)
                         }:$progress"
                     }, onStartTrackingTouch = { seekBar ->
                         seekBar?.let {
@@ -116,7 +116,7 @@ class SignatureCanvasSettingAdapter :
                                 settingPenWidthTips.apply {
                                     visible()
                                     text = obtainString(
-                                        R.string.signature_canvas_setting_pen_width_error
+                                        com.maunc.base.R.string.signature_canvas_setting_pen_width_error
                                     )
                                 }
                             } else {
@@ -134,7 +134,7 @@ class SignatureCanvasSettingAdapter :
                 val eraserWidthTv =
                     haveView.findViewById<TextView>(R.id.item_canvas_setting_eraser_width_tv)
                 eraserWidthTv.text = "${
-                    obtainString(R.string.signature_canvas_setting_current_eraser_width_text)
+                    obtainString(com.maunc.base.R.string.signature_canvas_setting_current_eraser_width_text)
                 }:$storageEraserWidth"
                 val settingEraserWidthTips =
                     haveView.findViewById<TextView>(R.id.item_canvas_setting_eraser_width_tips_tv)
@@ -145,7 +145,7 @@ class SignatureCanvasSettingAdapter :
                     progress = storageEraserWidth
                     addSeekBarListener(onProgressChanged = { seekBar, progress, fromUser ->
                         eraserWidthTv.text = "${
-                            obtainString(R.string.signature_canvas_setting_current_eraser_width_text)
+                            obtainString(com.maunc.base.R.string.signature_canvas_setting_current_eraser_width_text)
                         }:$progress"
                     }, onStartTrackingTouch = { seekBar ->
                         seekBar?.let {
@@ -158,7 +158,7 @@ class SignatureCanvasSettingAdapter :
                                 settingEraserWidthTips.apply {
                                     visible()
                                     text = obtainString(
-                                        R.string.signature_canvas_setting_eraser_width_error
+                                        com.maunc.base.R.string.signature_canvas_setting_eraser_width_error
                                     )
                                 }
                             } else {
@@ -186,28 +186,28 @@ class SignatureCanvasSettingAdapter :
                         mutableListInsert(
                             CanvasSettingColorData(
                                 colorType = CanvasSettingColorData.R_COLOR_TYPE,
-                                title = obtainString(R.string.canvas_setting_color_r_text),
+                                title = obtainString(com.maunc.base.R.string.canvas_setting_color_r_text),
                                 seekValue = rValue,
-                                progressTint = R.color.red,
-                                progressBackgroundTint = R.color.red_seek,
+                                progressTint = com.maunc.base.R.color.red,
+                                progressBackgroundTint = com.maunc.base.R.color.red_seek,
                             ), CanvasSettingColorData(
                                 colorType = CanvasSettingColorData.G_COLOR_TYPE,
-                                title = obtainString(R.string.canvas_setting_color_g_text),
+                                title = obtainString(com.maunc.base.R.string.canvas_setting_color_g_text),
                                 seekValue = gValue,
-                                progressTint = R.color.green,
-                                progressBackgroundTint = R.color.green_seek,
+                                progressTint = com.maunc.base.R.color.green,
+                                progressBackgroundTint = com.maunc.base.R.color.green_seek,
                             ), CanvasSettingColorData(
                                 colorType = CanvasSettingColorData.B_COLOR_TYPE,
-                                title = obtainString(R.string.canvas_setting_color_b_text),
+                                title = obtainString(com.maunc.base.R.string.canvas_setting_color_b_text),
                                 seekValue = bValue,
-                                progressTint = R.color.blue,
-                                progressBackgroundTint = R.color.blue_seek,
+                                progressTint = com.maunc.base.R.color.blue,
+                                progressBackgroundTint = com.maunc.base.R.color.blue_seek,
                             ), CanvasSettingColorData(
                                 colorType = CanvasSettingColorData.A_COLOR_TYPE,
-                                title = obtainString(R.string.canvas_setting_color_a_text),
+                                title = obtainString(com.maunc.base.R.string.canvas_setting_color_a_text),
                                 seekValue = aValue,
-                                progressTint = R.color.black,
-                                progressBackgroundTint = R.color.alpha_seek,
+                                progressTint = com.maunc.base.R.color.black,
+                                progressBackgroundTint = com.maunc.base.R.color.alpha_seek,
                             )
                         )
                         setColorSeekListener { type, progress ->

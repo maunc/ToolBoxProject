@@ -10,15 +10,15 @@ import com.maunc.toolbox.pushbox.data.PushBoxSettingData
 class PushBoxSettingViewModel : BaseViewModel<BaseModel>() {
     var settingDataList = mutableListOf<PushBoxSettingData>().mutableListInsert(
         PushBoxSettingData(
-            title = obtainString(R.string.push_box_setting_preview_text),
+            title = obtainString(com.maunc.base.R.string.push_box_setting_preview_text),
             itemType = PushBoxSettingData.PUSH_BOX_MAP_PREVIEW_TYPE
         ),
         PushBoxSettingData(
-            title = obtainString(R.string.push_box_setting_controller_size_text),
+            title = obtainString(com.maunc.base.R.string.push_box_setting_controller_size_text),
             itemType = PushBoxSettingData.PUSH_BOX_CONTROLLER_SIZE
         ),
         PushBoxSettingData(
-            title = obtainString(R.string.push_box_setting_touch_move_text),
+            title = obtainString(com.maunc.base.R.string.push_box_setting_touch_move_text),
             itemType = PushBoxSettingData.PUSH_BOX_TOUCH_VIEW
         ),
     )

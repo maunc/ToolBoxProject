@@ -24,38 +24,38 @@ class FtpRemoteFileAdapter :
             itemFtpRemoteFileExpandIv.visibleOrGone(item.isDir)
             when (item.fileType) {
                 FtpRemoteFileData.LOCAL_FILE_TYPE_DIR -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_dir)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_dir)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_IMAGE -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_image)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_image)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_VIDEO -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_video)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_video)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_AUDIO -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_audio)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_audio)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_DOCUMENT -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_doc)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_doc)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_ARCHIVE -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_zip)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_zip)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_APK -> {
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_TEXT -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_text)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_text)
                 }
 
                 FtpRemoteFileData.LOCAL_FILE_TYPE_UNKNOWN -> {
-                    itemFtpRemoteFileTypeImage.setImageResource(R.drawable.icon_local_file_unknown)
+                    itemFtpRemoteFileTypeImage.setImageResource(com.maunc.base.R.drawable.icon_local_file_unknown)
                 }
             }
         }

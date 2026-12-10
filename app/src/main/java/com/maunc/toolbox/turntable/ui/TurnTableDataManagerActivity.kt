@@ -14,7 +14,7 @@ import com.maunc.base.ext.obtainString
 import com.maunc.base.ext.toJson
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.databinding.ActivityTurnTableDataManagerBinding
 import com.maunc.toolbox.turntable.adapter.TurnTableDataManagerAdapter
 import com.maunc.toolbox.turntable.constant.RESULT_SOURCE_FROM_TURN_NEW_TURN_TABLE_PAGE
@@ -50,7 +50,7 @@ class TurnTableDataManagerActivity :
         mDatabind.turnTableDataManagerViewModel = mViewModel
         mDatabind.turnTableDataManagerAdapter = turnTableDataManagerAdapter
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.turn_table_title_manager_data_tv)
+            obtainString(com.maunc.base.R.string.turn_table_title_manager_data_tv)
         mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_add)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
@@ -63,19 +63,19 @@ class TurnTableDataManagerActivity :
         }
         mDatabind.turnTableDataManageDataRecycler.setSwipeMenuCreator { leftMenu, rightMenu, pos ->
             val deleteItem = SwipeMenuItem(this)
-                .setWidth(obtainDimens(R.dimen.dp_80))
+                .setWidth(obtainDimens(com.maunc.base.R.dimen.dp_80))
                 .setHeight(RecyclerView.LayoutParams.MATCH_PARENT)
-                .setBackgroundColorResource(R.color.red)
-                .setTextColorResource(R.color.white)
+                .setBackgroundColorResource(com.maunc.base.R.color.red)
+                .setTextColorResource(com.maunc.base.R.color.white)
                 .setTextSize(mViewModel.swipeItemTextSize)
-                .setText(obtainString(R.string.turn_table_recycler_item_menu_delete_tv))
+                .setText(obtainString(com.maunc.base.R.string.turn_table_recycler_item_menu_delete_tv))
             val editItem = SwipeMenuItem(this)
-                .setWidth(obtainDimens(R.dimen.dp_160))
+                .setWidth(obtainDimens(com.maunc.base.R.dimen.dp_160))
                 .setHeight(RecyclerView.LayoutParams.MATCH_PARENT)
-                .setBackgroundColorResource(R.color.blue)
-                .setTextColorResource(R.color.white)
+                .setBackgroundColorResource(com.maunc.base.R.color.blue)
+                .setTextColorResource(com.maunc.base.R.color.white)
                 .setTextSize(mViewModel.swipeItemTextSize)
-                .setText(obtainString(R.string.turn_table_recycler_item_menu_edit_tv))
+                .setText(obtainString(com.maunc.base.R.string.turn_table_recycler_item_menu_edit_tv))
             rightMenu.addMenuItem(editItem)
             rightMenu.addMenuItem(deleteItem)
         }

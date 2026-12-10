@@ -50,7 +50,7 @@ class RandomSelectGroupViewModel : BaseViewModel<BaseModel>() {
             showTipsBool.value = false
         } else {
             showTipsBool.value = true
-            tipsStrVar.value = obtainString(R.string.select_group_to_main_tips_text)
+            tipsStrVar.value = obtainString(com.maunc.base.R.string.select_group_to_main_tips_text)
         }
     }
 }

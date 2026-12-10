@@ -24,7 +24,7 @@ class PushBoxPreViewActivity :
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.push_box_preview_text)
+            obtainString(com.maunc.base.R.string.push_box_preview_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

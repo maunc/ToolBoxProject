@@ -14,27 +14,27 @@ class PushBoxMainViewModel : BaseViewModel<BaseModel>() {
 
     fun initFunctionList() = mutableListOf<PushBoxMainFunctionData>().mutableListInsert(
         PushBoxMainFunctionData(
-            title = obtainString(R.string.push_box_main_up_gradle_text),
-            img = R.drawable.icon_ffmpeg_convert,
-            backgroundRes = R.drawable.bg_radius_12_blue,
+            title = obtainString(com.maunc.base.R.string.push_box_main_up_gradle_text),
+            img = com.maunc.base.R.drawable.icon_ffmpeg_convert,
+            backgroundRes = com.maunc.base.R.drawable.bg_radius_12_blue,
             functionType = PushBoxMainFunctionData.PUSH_BOX_MAIN_FUNCTION_UP_GRADE
         ),
         PushBoxMainFunctionData(
-            title = obtainString(R.string.push_box_main_next_gradle_text),
-            img = R.drawable.icon_ffmpeg_convert,
-            backgroundRes = R.drawable.bg_radius_12_blue,
+            title = obtainString(com.maunc.base.R.string.push_box_main_next_gradle_text),
+            img = com.maunc.base.R.drawable.icon_ffmpeg_convert,
+            backgroundRes = com.maunc.base.R.drawable.bg_radius_12_blue,
             functionType = PushBoxMainFunctionData.PUSH_BOX_MAIN_FUNCTION_NEXT_GRADE
         ),
         PushBoxMainFunctionData(
-            title = obtainString(R.string.push_box_main_undo_text),
-            img = R.drawable.icon_loading,
-            backgroundRes = R.drawable.bg_radius_12_purple,
+            title = obtainString(com.maunc.base.R.string.push_box_main_undo_text),
+            img = com.maunc.base.R.drawable.icon_loading,
+            backgroundRes = com.maunc.base.R.drawable.bg_radius_12_purple,
             functionType = PushBoxMainFunctionData.PUSH_BOX_MAIN_FUNCTION_UNDO_GRADE
         ),
         PushBoxMainFunctionData(
-            title = obtainString(R.string.push_box_main_re_start_text),
-            img = R.drawable.icon_loading,
-            backgroundRes = R.drawable.bg_radius_12_red,
+            title = obtainString(com.maunc.base.R.string.push_box_main_re_start_text),
+            img = com.maunc.base.R.drawable.icon_loading,
+            backgroundRes = com.maunc.base.R.drawable.bg_radius_12_red,
             functionType = PushBoxMainFunctionData.PUSH_BOX_MAIN_FUNCTION_RESTART_GRADE
         ),
     )

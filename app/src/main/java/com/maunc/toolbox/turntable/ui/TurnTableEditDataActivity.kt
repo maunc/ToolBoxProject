@@ -10,7 +10,7 @@ import com.maunc.base.ext.obtainString
 import com.maunc.base.ext.toastShort
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.base.utils.KeyBroadUtils
 import com.maunc.toolbox.databinding.ActivityTurnTableEditDataBinding
@@ -36,7 +36,7 @@ class TurnTableEditDataActivity :
 
     private val tipSaveDialog by lazy {
         CommonDialog().setTitle(
-            obtainString(R.string.turn_table_edit_data_error_tips_five_tv)
+            obtainString(com.maunc.base.R.string.turn_table_edit_data_error_tips_five_tv)
         ).setSureListener {
             saveDataEvent()
         }.setCancelListener {
@@ -51,7 +51,7 @@ class TurnTableEditDataActivity :
                 @SuppressLint("NotifyDataSetChanged")
                 override fun onRemoveEditName(position: Int) {
                     if (data.size <= MIN_EDIT_DATA_NUMBER) {
-                        mViewModel.showErrorTips(obtainString(R.string.turn_table_edit_data_error_tips_one_tv))
+                        mViewModel.showErrorTips(obtainString(com.maunc.base.R.string.turn_table_edit_data_error_tips_one_tv))
                         return
                     }
                     mViewModel.hasEdited.value = true
@@ -72,7 +72,7 @@ class TurnTableEditDataActivity :
                 }
 
                 override fun onEditSpaceAfterTextChanged(position: Int) {
-                    mViewModel.showErrorTips(obtainString(R.string.turn_table_edit_data_error_tips_four_tv))
+                    mViewModel.showErrorTips(obtainString(com.maunc.base.R.string.turn_table_edit_data_error_tips_four_tv))
                 }
             })
         }
@@ -81,7 +81,7 @@ class TurnTableEditDataActivity :
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.turnTableEditDataViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.turn_table_title_new_data_tv)
+            obtainString(com.maunc.base.R.string.turn_table_title_new_data_tv)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             baseFinishActivity()
         }
@@ -96,7 +96,7 @@ class TurnTableEditDataActivity :
         }
         mDatabind.turnTableEditAddDataTv.clickScale {
             if (turnTableEditDataAdapter.data.size >= MAX_EDIT_DATA_NUMBER) {
-                mViewModel.showErrorTips(obtainString(R.string.turn_table_edit_data_error_tips_two_tv))
+                mViewModel.showErrorTips(obtainString(com.maunc.base.R.string.turn_table_edit_data_error_tips_two_tv))
                 return@clickScale
             }
             turnTableEditDataAdapter.addEditNameItem(GLOBAL_NONE_STRING)
@@ -114,7 +114,7 @@ class TurnTableEditDataActivity :
     private fun saveDataEvent() {
         turnTableEditDataAdapter.data.forEach { editData ->
             if (editData.content.isEmpty()) {
-                mViewModel.showErrorTips(obtainString(R.string.turn_table_edit_data_error_tips_three_tv))
+                mViewModel.showErrorTips(obtainString(com.maunc.base.R.string.turn_table_edit_data_error_tips_three_tv))
                 return
             }
         }
@@ -151,7 +151,7 @@ class TurnTableEditDataActivity :
     override fun createObserver() {
         mViewModel.saveResult.observe(this) {
             if (it) {
-                toastShort(obtainString(R.string.turn_table_edit_data_save_success_tv))
+                toastShort(obtainString(com.maunc.base.R.string.turn_table_edit_data_save_success_tv))
                 baseFinishActivity()
             }
         }

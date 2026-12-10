@@ -12,19 +12,19 @@ class SignatureCanvasSettingViewModel : BaseViewModel<BaseModel>() {
     var settingDataList = mutableListOf<CanvasSettingData>().apply {
         mutableListInsert(
             CanvasSettingData(
-                title = obtainString(R.string.signature_canvas_setting_pen_width_text),
+                title = obtainString(com.maunc.base.R.string.signature_canvas_setting_pen_width_text),
                 itemType = CanvasSettingData.CANVAS_PEN_WIDTH_TYPE
             ),
             CanvasSettingData(
-                title = obtainString(R.string.signature_canvas_setting_eraser_width_text),
+                title = obtainString(com.maunc.base.R.string.signature_canvas_setting_eraser_width_text),
                 itemType = CanvasSettingData.CANVAS_ERASER_WIDTH_TYPE
             ),
             CanvasSettingData(
-                title = obtainString(R.string.signature_canvas_setting_pen_color_text),
+                title = obtainString(com.maunc.base.R.string.signature_canvas_setting_pen_color_text),
                 itemType = CanvasSettingData.CANVAS_PEN_COLOR_TYPE
             ),
             CanvasSettingData(
-                title = obtainString(R.string.signature_canvas_setting_manager_file_text),
+                title = obtainString(com.maunc.base.R.string.signature_canvas_setting_manager_file_text),
                 itemType = CanvasSettingData.CANVAS_FILE_MANAGE
             )
         )

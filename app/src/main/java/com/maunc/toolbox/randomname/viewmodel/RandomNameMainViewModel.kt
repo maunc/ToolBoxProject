@@ -9,9 +9,9 @@ import com.maunc.base.ui.BaseViewModel
 import com.maunc.base.ui.launch
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.ARRAY_INDEX_ONE
-import com.maunc.toolbox.commonbase.constant.ARRAY_INDEX_ZERO
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.ARRAY_INDEX_ONE
+import com.maunc.base.constant.ARRAY_INDEX_ZERO
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.commonbase.database.randomNameTransactionDao
 import com.maunc.toolbox.randomname.constant.RANDOM_AUTO
 import com.maunc.toolbox.randomname.constant.RANDOM_MANUAL
@@ -36,7 +36,7 @@ class RandomNameMainViewModel : BaseViewModel<BaseModel>() {
     private var runAutoJob: Job? = null //自动点名任务
 
     var reStartSelectDataEvent = MutableLiveData<Boolean>() //是否重置数据
-    var targetRunRandomName = MutableLiveData(obtainString(R.string.random_none_text))//随机中选中了哪一个
+    var targetRunRandomName = MutableLiveData(obtainString(com.maunc.base.R.string.random_none_text))//随机中选中了哪一个
     var targetRandomName = MutableLiveData<String>()//随机结果选中了哪一个
     var randomTips = MutableLiveData(GLOBAL_NONE_STRING) //tips
     var runRandomStatus = MutableLiveData(RUN_STATUS_NONE)//当前随机时状态
@@ -171,13 +171,13 @@ class RandomNameMainViewModel : BaseViewModel<BaseModel>() {
      */
     fun startRandom() {
         if (randomGroupValue.value?.isEmpty() == true) {
-            randomTips.value = obtainString(R.string.random_start_not_data_tips)
+            randomTips.value = obtainString(com.maunc.base.R.string.random_start_not_data_tips)
             return
         }
         if (!appViewModel.randomNameRunRepeat.value!!) {
             notSelects.let {
                 if (it.isEmpty()) {
-                    randomTips.value = obtainString(R.string.random_start_error_tips)
+                    randomTips.value = obtainString(com.maunc.base.R.string.random_start_error_tips)
                     return
                 }
             }

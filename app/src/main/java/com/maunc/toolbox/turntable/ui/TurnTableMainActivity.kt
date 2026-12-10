@@ -42,8 +42,8 @@ class TurnTableMainActivity : BaseActivity<TurnTableMainViewModel, ActivityTurnT
         // 初始化
         mViewModel.initViewModelConfig()
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.turn_table_title)
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_setting)
+            obtainString(com.maunc.base.R.string.turn_table_title)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_setting)
         mDatabind.commonToolBar.commonToolBarCompatButton.clickScale {
             startTargetActivity(TurnTableSettingActivity::class.java)
         }

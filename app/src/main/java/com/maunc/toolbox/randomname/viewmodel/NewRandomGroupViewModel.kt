@@ -10,7 +10,7 @@ import com.maunc.base.ui.BaseModel
 import com.maunc.base.ui.BaseViewModel
 import com.maunc.base.ui.launch
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.commonbase.database.randomGroupDao
 import com.maunc.toolbox.randomname.constant.DELAY_UPDATE_LAYOUT
 import com.maunc.toolbox.randomname.database.table.RandomNameGroup
@@ -31,14 +31,14 @@ class NewRandomGroupViewModel : BaseViewModel<BaseModel>() {
 
     fun initiateCreateNewGroupEvent() {
         if (newGroupName.value!!.isEmpty()) {
-            handleShowTipsEvent(obtainString(R.string.new_group_edit_none_tips_text))
+            handleShowTipsEvent(obtainString(com.maunc.base.R.string.new_group_edit_none_tips_text))
             return
         }
         launch({
             randomGroupDao.queryRandomNameGroup(newGroupName.value!!)
         }, {
             it?.let {
-                handleShowTipsEvent(obtainString(R.string.new_group_edit_exist_tips_text))
+                handleShowTipsEvent(obtainString(com.maunc.base.R.string.new_group_edit_exist_tips_text))
             } ?: createNewGroup()
         }, {
             "queryRandomNameGroupByInsertTime error:${it.message}  ${it.stackTrace}".loge()

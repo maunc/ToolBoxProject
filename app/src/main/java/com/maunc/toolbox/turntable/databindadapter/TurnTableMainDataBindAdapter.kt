@@ -3,7 +3,7 @@ package com.maunc.toolbox.turntable.databindadapter
 import android.annotation.SuppressLint
 import androidx.appcompat.widget.AppCompatTextView
 import androidx.databinding.BindingAdapter
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 
 @SuppressLint("SetTextI18n")
 object TurnTableMainDataBindAdapter {

@@ -31,9 +31,9 @@ class RandomSelectGroupAdapter :
             mDataBind.itemSelectNameRecycler.visibleOrGone(item.randomNameGroup.isExpand)
             mDataBind.itemSelectExpandIv.setImageResource(
                 if (item.randomNameGroup.isExpand) {
-                    R.drawable.icon_group_expand_yes
+                    com.maunc.base.R.drawable.icon_group_expand_yes
                 } else {
-                    R.drawable.icon_group_expand_no
+                    com.maunc.base.R.drawable.icon_group_expand_no
                 }
             )
         }

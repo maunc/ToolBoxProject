@@ -17,7 +17,7 @@ class ChatRoomShowTextActivity :
     BaseActivity<ChatRoomShowTextViewModel, ActivityChatRoomShowTextBinding>() {
 
     override fun initView(savedInstanceState: Bundle?) {
-        enterActivityAnim(R.anim.enter_new_data_page_anim)
+        enterActivityAnim(com.maunc.base.R.anim.enter_new_data_page_anim)
         mDatabind.chatRoomShowTextViewModel = mViewModel
         ImmersionBar.with(this).hideBar(BarHide.FLAG_HIDE_BAR)
             .transparentBar().init()
@@ -37,7 +37,7 @@ class ChatRoomShowTextActivity :
     }
 
     private fun baseFinishCurrentActivity() {
-        finishCurrentActivity(exitAnim = R.anim.exit_new_data_page_anim)
+        finishCurrentActivity(exitAnim = com.maunc.base.R.anim.exit_new_data_page_anim)
     }
 
     override fun createObserver() {}

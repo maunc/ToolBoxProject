@@ -4,7 +4,7 @@ import android.widget.TextView
 import androidx.databinding.BindingAdapter
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.base.ext.gone
 import com.maunc.base.ext.obtainString
 import com.maunc.base.ext.visible
@@ -19,9 +19,9 @@ object RandomMainDataBindAdapter {
     @JvmStatic
     fun handleControlButtonTv(textView: TextView, runStatus: Int) {
         textView.text = when (runStatus) {
-            RUN_STATUS_NONE, RUN_STATUS_STOP -> obtainString(R.string.random_start_text)
-            RUN_STATUS_START -> obtainString(R.string.random_stop_text)
-            else -> obtainString(R.string.random_start_text)
+            RUN_STATUS_NONE, RUN_STATUS_STOP -> obtainString(com.maunc.base.R.string.random_start_text)
+            RUN_STATUS_START -> obtainString(com.maunc.base.R.string.random_stop_text)
+            else -> obtainString(com.maunc.base.R.string.random_start_text)
         }
     }
 
@@ -46,9 +46,9 @@ object RandomMainDataBindAdapter {
     @JvmStatic
     fun handleTargetNameTv(textView: TextView, randomName: String, runStatus: Int) {
         textView.text = when (runStatus) {
-            RUN_STATUS_NONE -> obtainString(R.string.random_none_text)
+            RUN_STATUS_NONE -> obtainString(com.maunc.base.R.string.random_none_text)
             RUN_STATUS_START, RUN_STATUS_STOP -> randomName
-            else -> obtainString(R.string.random_none_text)
+            else -> obtainString(com.maunc.base.R.string.random_none_text)
         }
     }
 

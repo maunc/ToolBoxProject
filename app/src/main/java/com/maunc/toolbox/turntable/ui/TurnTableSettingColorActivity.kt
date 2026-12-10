@@ -32,7 +32,7 @@ class TurnTableSettingColorActivity :
 
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.turn_table_title_setting_color)
+            obtainString(com.maunc.base.R.string.turn_table_title_setting_color)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

@@ -30,7 +30,7 @@ class ChronographMainActivity :
         // Chronometer
         mDatabind.chronographViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.chronograph_tool_bar_title)
+            obtainString(com.maunc.base.R.string.chronograph_tool_bar_title)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

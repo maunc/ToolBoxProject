@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.jetbrains.kotlin.android)
+    alias(libs.plugins.jetbrains.kotlin.kapt)
 }
 
 android {
@@ -14,7 +15,6 @@ android {
         consumerProguardFiles("consumer-rules.pro")
     }
     buildFeatures {
-        //noinspection DataBindingWithoutKapt
         dataBinding = true
     }
 
@@ -57,6 +57,7 @@ dependencies {
     api(libs.bundles.exo.player)
     api(libs.bundles.ext.glide)
     api(libs.bundles.ext.baseAdapter)
+    api(libs.ext.picture.selector)
     api(libs.ext.gson)
     api(libs.androidx.lifecycle.ktx)
     api(libs.ext.immersionbar)

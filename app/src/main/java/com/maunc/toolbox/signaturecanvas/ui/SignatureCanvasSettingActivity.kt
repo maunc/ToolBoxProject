@@ -25,7 +25,7 @@ class SignatureCanvasSettingActivity :
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.signatureCanvasSettingViewModel = mViewModel
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.signature_canvas_setting_text)
+            obtainString(com.maunc.base.R.string.signature_canvas_setting_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

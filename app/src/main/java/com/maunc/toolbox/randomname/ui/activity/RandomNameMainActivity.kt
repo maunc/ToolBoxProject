@@ -62,11 +62,11 @@ class RandomNameMainActivity :
         // 初始化
         mViewModel.initRandomList()
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.random_title_text)
+            obtainString(com.maunc.base.R.string.random_title_text)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_setting)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_setting)
         mDatabind.commonToolBar.commonToolBarCompatButton.clickScale {
             randomMainActivityResult.launch(
                 obtainActivityIntent(RandomSettingActivity::class.java)
@@ -143,11 +143,11 @@ class RandomNameMainActivity :
                 if (value == null) {
                     mViewModel.countTargetRandomName[it] = 1
                     mDatabind.randomMainNameCountTv.text =
-                        String.format(obtainString(R.string.random_main_enum_count_text), 1)
+                        String.format(obtainString(com.maunc.base.R.string.random_main_enum_count_text), 1)
                 } else {
                     mViewModel.countTargetRandomName[it] = value + 1
                     mDatabind.randomMainNameCountTv.text =
-                        String.format(obtainString(R.string.random_main_enum_count_text), value + 1)
+                        String.format(obtainString(com.maunc.base.R.string.random_main_enum_count_text), value + 1)
                 }
             }
             mViewModel.selectListChange.value = true

@@ -8,7 +8,7 @@ import com.maunc.base.ui.BaseModel
 import com.maunc.base.ui.BaseViewModel
 import com.maunc.ftp.ftpConnectManager
 import com.maunc.toolbox.R
-import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
+import com.maunc.base.constant.GLOBAL_NONE_STRING
 import com.maunc.base.utils.obtainSDCardRootPath
 import com.maunc.toolbox.ftp.data.FtpConnectConfigData
 import com.maunc.toolbox.ftp.data.FtpRemoteFileData
@@ -35,28 +35,28 @@ class FtpConnectViewModel : BaseViewModel<BaseModel>() {
 
     val ftpConnectConfigList = mutableListOf<FtpConnectConfigData>().mutableListInsert(
         FtpConnectConfigData(
-            title = obtainString(R.string.ftp_server_host_text),
+            title = obtainString(com.maunc.base.R.string.ftp_server_host_text),
             type = FtpServerConfigData.FTP_SHARE_DIR,
             content = "10.193.202.145",
-            editHint = obtainString(R.string.ftp_server_host_tips_text)
+            editHint = obtainString(com.maunc.base.R.string.ftp_server_host_tips_text)
         ),
         FtpConnectConfigData(
-            title = obtainString(R.string.ftp_server_port_text),
+            title = obtainString(com.maunc.base.R.string.ftp_server_port_text),
             type = FtpServerConfigData.FTP_PORT_TYPE,
-            content = obtainString(R.string.ftp_server_default_port_text),
-            editHint = obtainString(R.string.ftp_server_port_tips_text)
+            content = obtainString(com.maunc.base.R.string.ftp_server_default_port_text),
+            editHint = obtainString(com.maunc.base.R.string.ftp_server_port_tips_text)
         ),
         FtpConnectConfigData(
-            title = obtainString(R.string.ftp_server_use_text),
+            title = obtainString(com.maunc.base.R.string.ftp_server_use_text),
             type = FtpServerConfigData.FTP_USE_TYPE,
-            content = obtainString(R.string.ftp_server_default_use_text),
-            editHint = obtainString(R.string.ftp_server_use_tips_text)
+            content = obtainString(com.maunc.base.R.string.ftp_server_default_use_text),
+            editHint = obtainString(com.maunc.base.R.string.ftp_server_use_tips_text)
         ),
         FtpConnectConfigData(
-            title = obtainString(R.string.ftp_server_pass_word_text),
+            title = obtainString(com.maunc.base.R.string.ftp_server_pass_word_text),
             type = FtpServerConfigData.FTP_PASS_WORD_TYPE,
-            content = obtainString(R.string.ftp_server_default_pass_word_text),
-            editHint = obtainString(R.string.ftp_server_pass_word_tips_text)
+            content = obtainString(com.maunc.base.R.string.ftp_server_default_pass_word_text),
+            editHint = obtainString(com.maunc.base.R.string.ftp_server_pass_word_tips_text)
         ),
     )
 

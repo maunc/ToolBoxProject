@@ -20,7 +20,6 @@ import com.maunc.toolbox.commonbase.viewmodel.ToolBoxMainViewModel
 import com.maunc.toolbox.databinding.ActivityToolBoxMainBinding
 import com.alibaba.android.arouter.launcher.ARouter
 import com.maunc.router.RoutePaths
-import com.maunc.toolbox.ffmpeg.ui.FFmpegMainActivity
 import com.maunc.toolbox.ftp.ui.activity.FtpMainActivity
 import com.maunc.toolbox.pushbox.ui.activity.PushBoxMainActivity
 import com.maunc.toolbox.randomname.ui.activity.RandomNameMainActivity
@@ -52,7 +51,7 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
                         startTargetActivity(TurnTableMainActivity::class.java)
 
                     ToolBoxItemData.TOOL_BOX_ITEM_FFMPEG -> if (checkFilePermission()) {
-                        startTargetActivity(FFmpegMainActivity::class.java)
+                        ARouter.getInstance().build(RoutePaths.FFMPEG_MAIN).navigation(this@ToolBoxMainActivity)
                     }
 
                     ToolBoxItemData.TOOL_BOX_ITEM_PUSH_BOX ->
@@ -73,10 +72,10 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
 
     override fun initView(savedInstanceState: Bundle?) {
         appViewModel.initMMKV()
-        mDatabind.commonToolBar.commonToolBarBackButton.setImageResource(R.drawable.icon_meun)
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_setting)
+        mDatabind.commonToolBar.commonToolBarBackButton.setImageResource(com.maunc.base.R.drawable.icon_meun)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_setting)
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
-            obtainString(R.string.app_name)
+            obtainString(com.maunc.base.R.string.app_name)
         mDatabind.toolBoxMainRecycler.layoutManager = linearLayoutManager()
         mDatabind.toolBoxMainRecycler.addCustomizeItemDecoration()
         mDatabind.toolBoxMainRecycler.adapter = toolBoxManagerAdapter
@@ -100,7 +99,7 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
                 if (actionState != ItemTouchHelper.ACTION_STATE_IDLE) {
                     viewHolder?.itemView?.setScale(1.1f, 1.1f)
                     viewHolder?.itemView?.background =
-                        obtainDrawable(R.drawable.stroke_black_bg_gray_radius_24)
+                        obtainDrawable(com.maunc.base.R.drawable.stroke_black_bg_gray_radius_24)
                 }
             },
             onClearView = { recyclerView, viewHolder ->
@@ -110,7 +109,7 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
                     }.toMutableList())
                     viewHolder.itemView.setScale(1.0f, 1.0f)
                     viewHolder.itemView.background =
-                        obtainDrawable(R.drawable.bg_item_tool_box_selector)
+                        obtainDrawable(com.maunc.base.R.drawable.bg_item_tool_box_selector)
                 }
             }
         )

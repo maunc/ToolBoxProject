@@ -22,7 +22,7 @@ class FtpServerConfigActivity :
     }
 
     override fun initView(savedInstanceState: Bundle?) {
-        enterActivityAnim(R.anim.enter_new_data_page_anim)
+        enterActivityAnim(com.maunc.base.R.anim.enter_new_data_page_anim)
         KeyBroadUtils.registerKeyBoardHeightListener(this) { keyBoardHeight ->
             mViewModel.updateNewGroupLayout(keyBoardHeight, mDatabind.ftpServerConfigMain)
         }
@@ -54,7 +54,7 @@ class FtpServerConfigActivity :
         action()
         finishCurrentResultToActivity(
             resultCode = RESULT_SOURCE_FROM_FTP_SERVER_CONFIG_PAGE,
-            exitAnim = R.anim.exit_new_data_page_anim,
+            exitAnim = com.maunc.base.R.anim.exit_new_data_page_anim,
             intent = obtainIntentPutData(mutableMapOf<String, Any>().apply {
                 put(FtpServerFragment.FTP_PORT_KEY, ftpServerConfigAdapter.data[0].content.toInt())
                 put(FtpServerFragment.FTP_USER_KEY, ftpServerConfigAdapter.data[1].content)

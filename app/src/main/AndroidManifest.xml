@@ -64,25 +64,7 @@
             android:name=".pushbox.ui.activity.PushBoxMainActivity"
             android:exported="false" />
         <activity
-            android:name=".ffmpeg.ui.FFmpegMergeMp4Activity"
-            android:exported="false" />
-        <activity
-            android:name=".ffmpeg.ui.FFmpegH265OrH264ToMp4Activity"
-            android:exported="false" />
-        <activity
             android:name=".randomname.ui.activity.RandomBuiltinDataActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ffmpeg.ui.FFmpegM3u8ToMp4Activity"
-            android:exported="false" />
-        <activity
-            android:name=".ffmpeg.ui.FFmpegMp4ToMp3Activity"
-            android:exported="false" />
-        <activity
-            android:name=".ffmpeg.ui.FFmpegMp4ToGifActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ffmpeg.ui.FFmpegMainActivity"
             android:exported="false" />
         <activity
             android:name=".turntable.ui.TurnTableSettingColorActivity"
