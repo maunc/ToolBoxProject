@@ -13,7 +13,6 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
 import com.maunc.toolbox.chatroom.ui.activity.ChatRoomActivity
-import com.maunc.toolbox.chronograph.ui.ChronographMainActivity
 import com.maunc.toolbox.commonbase.adapter.ToolBoxManagerAdapter
 import com.maunc.toolbox.commonbase.data.ToolBoxItemData
 import com.maunc.base.utils.checkFilePermission
@@ -37,7 +36,7 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
                 val itemData = getItem(pos)
                 when (itemData.itemType) {
                     ToolBoxItemData.TOOL_BOX_ITEM_CHRONOGRAPH ->
-                        startTargetActivity(ChronographMainActivity::class.java)
+                        ARouter.getInstance().build(RoutePaths.CHRONOGRAPH).navigation(this@ToolBoxMainActivity)
 
                     ToolBoxItemData.TOOL_BOX_ITEM_RANDOM_NAME ->
                         startTargetActivity(RandomNameMainActivity::class.java)

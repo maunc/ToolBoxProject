@@ -3,10 +3,10 @@ package com.maunc.toolbox.chronograph.adpater
 import android.annotation.SuppressLint
 import com.chad.library.adapter.base.BaseQuickAdapter
 import com.chad.library.adapter.base.viewholder.BaseDataBindingHolder
-import com.maunc.toolbox.R
+import com.maunc.toolbox.chronograph.R
 import com.maunc.toolbox.chronograph.constant.timeUnitMillion
 import com.maunc.toolbox.chronograph.data.ChronographData
-import com.maunc.toolbox.databinding.ItemChronographBinding
+import com.maunc.toolbox.chronograph.databinding.ItemChronographBinding
 
 @SuppressLint("SetTextI18n", "NotifyDataSetChanged")
 class ChronographAdapter :

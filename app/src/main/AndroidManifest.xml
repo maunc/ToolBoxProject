@@ -128,9 +128,7 @@
             android:screenOrientation="portrait"
             android:windowSoftInputMode="stateVisible|adjustResize"
             tools:ignore="DiscouragedApi,LockedOrientationActivity" />
-        <activity
-            android:name=".chronograph.ui.ChronographMainActivity"
-            android:exported="false" />
+
         <activity
             android:name=".commonbase.ui.activity.ToolBoxMainActivity"
             android:exported="true">

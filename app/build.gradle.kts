@@ -121,6 +121,9 @@ android {
 dependencies {
 
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar", "*.aar"))))
+    if (!providers.gradleProperty("isRunChronograph").map(String::toBoolean).getOrElse(false)) {
+        implementation(project(":chronograph_app"))
+    }
     implementation(project(":library_router"))
     if (!providers.gradleProperty("isRunDeviceMsg").map(String::toBoolean).getOrElse(false)) {
         implementation(project(":devicemsg_app"))

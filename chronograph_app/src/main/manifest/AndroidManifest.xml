@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application android:name="com.maunc.toolbox.chronograph.ChronographApplication"
+        android:allowBackup="true"
+        android:label="@string/chronograph_tool_bar_title"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Chronograph">
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="480" />
+        <meta-data
+            android:name="design_height_in_dp"
+            android:value="800"
+            />
+        <activity android:name="com.maunc.toolbox.chronograph.ui.ChronographMainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

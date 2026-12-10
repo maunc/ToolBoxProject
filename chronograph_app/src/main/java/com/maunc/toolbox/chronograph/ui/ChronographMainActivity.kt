@@ -1,21 +1,24 @@
 package com.maunc.toolbox.chronograph.ui
 
 import android.os.Bundle
+import com.alibaba.android.arouter.facade.annotation.Route
+import com.maunc.router.RoutePaths
 import androidx.lifecycle.lifecycleScope
 import com.maunc.base.ext.clickScale
 import com.maunc.base.ext.finishCurrentActivity
 import com.maunc.base.ext.linearLayoutManager
 import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseActivity
-import com.maunc.toolbox.R
+import com.maunc.toolbox.chronograph.R
 import com.maunc.toolbox.chronograph.adpater.ChronographAdapter
 import com.maunc.toolbox.chronograph.constant.CHRONOGRAPH_STATUS_NONE
 import com.maunc.toolbox.chronograph.constant.DEF_TIME_TEXT
 import com.maunc.toolbox.chronograph.constant.timeUnitMillion
 import com.maunc.toolbox.chronograph.viewmodel.ChronographMainViewModel
-import com.maunc.toolbox.databinding.ActivityChronographMainBinding
+import com.maunc.toolbox.chronograph.databinding.ActivityChronographMainBinding
 import kotlinx.coroutines.launch
 
+@Route(path = RoutePaths.CHRONOGRAPH)
 class ChronographMainActivity :
     BaseActivity<ChronographMainViewModel, ActivityChronographMainBinding>() {
 

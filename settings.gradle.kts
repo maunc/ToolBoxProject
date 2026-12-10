@@ -48,4 +48,6 @@ include(":library_usb_manager") // U盘
 include(":library_ftp_server") //ftp
 include(":library_ffmpeg")
 include(":library_router")
+
 include(":devicemsg_app")
+include(":chronograph_app")
