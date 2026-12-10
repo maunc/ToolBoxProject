@@ -11,7 +11,7 @@ import com.maunc.base.ext.toastShort
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.base.utils.KeyBroadUtils
 import com.maunc.toolbox.databinding.ActivityTurnTableEditDataBinding
 import com.maunc.toolbox.turntable.adapter.TurnTableEditDataAdapter

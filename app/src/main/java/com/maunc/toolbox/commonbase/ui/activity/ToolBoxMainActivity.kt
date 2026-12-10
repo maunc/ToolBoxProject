@@ -19,7 +19,8 @@ import com.maunc.toolbox.commonbase.data.ToolBoxItemData
 import com.maunc.base.utils.checkFilePermission
 import com.maunc.toolbox.commonbase.viewmodel.ToolBoxMainViewModel
 import com.maunc.toolbox.databinding.ActivityToolBoxMainBinding
-import com.maunc.toolbox.devicemsg.ui.DeviceMessageActivity
+import com.alibaba.android.arouter.launcher.ARouter
+import com.maunc.router.RoutePaths
 import com.maunc.toolbox.ffmpeg.ui.FFmpegMainActivity
 import com.maunc.toolbox.ftp.ui.activity.FtpMainActivity
 import com.maunc.toolbox.pushbox.ui.activity.PushBoxMainActivity
@@ -63,8 +64,9 @@ class ToolBoxMainActivity : BaseActivity<ToolBoxMainViewModel, ActivityToolBoxMa
                     }
 
                     ToolBoxItemData.TOOL_BOX_ITEM_DEVICE_MSG ->
-                        startTargetActivity(DeviceMessageActivity::class.java)
-
+                        ARouter.getInstance()
+                            .build(RoutePaths.DEVICE_MESSAGE)
+                            .navigation(this@ToolBoxMainActivity)
                 }
             }
         }

@@ -7,4 +7,5 @@
     <color name="blue">#008EFF</color>
     <color name="green">#00FF0A</color>
     <color name="gray">#CCCCCC</color>
+    <color name="gray_f0">#F0F0F0</color>
 </resources>

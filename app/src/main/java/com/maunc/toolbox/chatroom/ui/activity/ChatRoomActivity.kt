@@ -52,7 +52,7 @@ import com.maunc.toolbox.commonbase.constant.FIVE_DELAY_MILLIS
 import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
 import com.maunc.toolbox.commonbase.constant.ONE_DELAY_MILLIS
 import com.maunc.toolbox.commonbase.constant.ONE_DELAY_S
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.base.utils.KeyBroadUtils
 import com.maunc.base.utils.RequestPermissionHelper
 import com.maunc.base.utils.hasCameraPermission

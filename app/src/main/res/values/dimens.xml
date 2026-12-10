@@ -3,9 +3,6 @@
     <!--sp-->
     <dimen name="sp_18">18sp</dimen>
 
-    <!--commonToolBar-->
-    <dimen name="common_tool_bar_height">60dp</dimen>
-    <dimen name="common_tool_bar_icon_size">30dp</dimen>
     <!--commonDialog-->
     <dimen name="common_dialog_width">300dp</dimen>
     <dimen name="common_dialog_height">200dp</dimen>

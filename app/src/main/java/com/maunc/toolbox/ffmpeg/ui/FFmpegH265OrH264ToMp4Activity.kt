@@ -10,7 +10,7 @@ import com.maunc.base.ext.toast
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_LOADING_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonLoadingDialog
+import com.maunc.base.ui.dialog.CommonLoadingDialog
 import com.maunc.toolbox.databinding.ActivityFfmpegH265OrH264ToMp4Binding
 import com.maunc.toolbox.ffmpeg.adapter.FFmpegH265OrH264ToMp4Adapter
 import com.maunc.toolbox.ffmpeg.constant.FFMPEG_ERROR

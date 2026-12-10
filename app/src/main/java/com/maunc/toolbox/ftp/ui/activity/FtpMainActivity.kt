@@ -11,7 +11,7 @@ import com.maunc.ftp.ftpConnectManager
 import com.maunc.ftp.ftpServerManager
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_NOTICE_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonNoticeDialog
+import com.maunc.base.ui.dialog.CommonNoticeDialog
 import com.maunc.toolbox.databinding.ActivityFtpMainBinding
 import com.maunc.toolbox.ftp.ui.fragment.FtpConnectFragment
 import com.maunc.toolbox.ftp.ui.fragment.FtpServerFragment

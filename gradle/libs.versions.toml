@@ -78,6 +78,9 @@ ext-room = [
 ]
 
 [libraries]
+arouter-api = { module = "com.alibaba:arouter-api", version = "1.5.2" }
+arouter-compiler = { module = "com.alibaba:arouter-compiler", version = "1.5.2" }
+
 #android应该导入的
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }

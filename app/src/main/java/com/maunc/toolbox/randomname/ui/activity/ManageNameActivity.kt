@@ -12,7 +12,7 @@ import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityManageNameBinding
 import com.maunc.toolbox.randomname.adapter.ManageGroupWithNameAdapter
 import com.maunc.toolbox.randomname.constant.GROUP_NAME_EXTRA
@@ -80,7 +80,7 @@ class ManageNameActivity :
     override fun initView(savedInstanceState: Bundle?) {
         mGroupName = intent?.extras?.getString(GROUP_NAME_EXTRA)
         mDatabind.manageGroupWithNameViewModel = mViewModel
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_add)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_add)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             baseFinishCurrentActivity()
         }

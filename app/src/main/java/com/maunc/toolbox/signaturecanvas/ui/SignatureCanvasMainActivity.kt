@@ -13,8 +13,8 @@ import com.maunc.base.ext.toast
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_EDIT_DATA_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
-import com.maunc.toolbox.commonbase.ui.dialog.CommonEditDataDialog
+import com.maunc.base.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonEditDataDialog
 import com.maunc.base.utils.PixelCopyUtils
 import com.maunc.toolbox.commonbase.utils.canvasEraserWidth
 import com.maunc.toolbox.commonbase.utils.canvasPenColorA

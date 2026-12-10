@@ -11,7 +11,7 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
 import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityTurnTableBuiltinDataBinding
 import com.maunc.toolbox.turntable.adapter.TurnTableBuiltinAdapter
 import com.maunc.toolbox.turntable.viewmodel.TurnTableBuiltinDataViewModel

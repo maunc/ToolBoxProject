@@ -15,7 +15,7 @@ import com.maunc.base.ext.obtainString
 import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityManageGroupBinding
 import com.maunc.toolbox.randomname.adapter.ManageGroupAdapter
 import com.maunc.toolbox.randomname.constant.GROUP_NAME_EXTRA
@@ -82,7 +82,7 @@ class ManageGroupActivity : BaseActivity<ManageGroupViewModel, ActivityManageGro
     @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
     override fun initView(savedInstanceState: Bundle?) {
         mDatabind.manageGroupViewModel = mViewModel
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_add)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_add)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

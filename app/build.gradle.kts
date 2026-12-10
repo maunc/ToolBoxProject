@@ -85,6 +85,7 @@ android {
     buildFeatures {
         //noinspection DataBindingWithoutKapt
         dataBinding = true
+        buildConfig = true
     }
 
     kotlinOptions {
@@ -120,6 +121,11 @@ android {
 dependencies {
 
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar", "*.aar"))))
+    implementation(project(":library_router"))
+    if (!providers.gradleProperty("isRunDeviceMsg").map(String::toBoolean).getOrElse(false)) {
+        implementation(project(":devicemsg_app"))
+    }
+    implementation(libs.arouter.api)
     implementation(project(":library_common_base"))
     implementation(project(":library_custom_view"))
     implementation(project(":library_live_eventbus"))

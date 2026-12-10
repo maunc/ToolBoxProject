@@ -51,7 +51,7 @@ class TurnTableDataManagerActivity :
         mDatabind.turnTableDataManagerAdapter = turnTableDataManagerAdapter
         mDatabind.commonToolBar.commonToolBarTitleTv.text =
             obtainString(R.string.turn_table_title_manager_data_tv)
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_add)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_add)
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }

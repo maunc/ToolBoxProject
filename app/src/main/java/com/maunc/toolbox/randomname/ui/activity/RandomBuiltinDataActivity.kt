@@ -10,7 +10,7 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.appViewModel
 import com.maunc.toolbox.commonbase.constant.COMMON_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonDialog
+import com.maunc.base.ui.dialog.CommonDialog
 import com.maunc.toolbox.databinding.ActivityRandomBuiltinDataBinding
 import com.maunc.toolbox.randomname.adapter.RandomSelectGroupAdapter
 import com.maunc.toolbox.randomname.viewmodel.RandomBuiltinDataViewModel

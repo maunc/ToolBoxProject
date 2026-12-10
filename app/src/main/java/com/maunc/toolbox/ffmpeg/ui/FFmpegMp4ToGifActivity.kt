@@ -14,7 +14,7 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_LOADING_DIALOG
 import com.maunc.toolbox.commonbase.constant.GLOBAL_NONE_STRING
-import com.maunc.toolbox.commonbase.ui.dialog.CommonLoadingDialog
+import com.maunc.base.ui.dialog.CommonLoadingDialog
 import com.maunc.toolbox.databinding.ActivityFfmpegMp4ToGifBinding
 import com.maunc.toolbox.ffmpeg.adapter.FFmpegMp4ToGifMsgAdapter
 import com.maunc.toolbox.ffmpeg.constant.FFMPEG_ERROR

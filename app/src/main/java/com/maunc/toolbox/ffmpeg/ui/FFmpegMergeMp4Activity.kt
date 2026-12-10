@@ -15,8 +15,8 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_EDIT_DATA_DIALOG
 import com.maunc.toolbox.commonbase.constant.COMMON_LOADING_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonEditDataDialog
-import com.maunc.toolbox.commonbase.ui.dialog.CommonLoadingDialog
+import com.maunc.base.ui.dialog.CommonEditDataDialog
+import com.maunc.base.ui.dialog.CommonLoadingDialog
 import com.maunc.toolbox.databinding.ActivityFfmpegMergeMp4Binding
 import com.maunc.toolbox.ffmpeg.adapter.FFmpegMergeMp4Adapter
 import com.maunc.toolbox.ffmpeg.constant.FFMPEG_ERROR
@@ -62,7 +62,7 @@ class FFmpegMergeMp4Activity :
         mDatabind.commonToolBar.commonToolBarBackButton.clickScale {
             finishCurrentActivity()
         }
-        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(R.drawable.icon_add)
+        mDatabind.commonToolBar.commonToolBarCompatButton.setImageResource(com.maunc.base.R.drawable.icon_add)
         mDatabind.commonToolBar.commonToolBarCompatButton.clickScale {
             mViewModel.startSelectMp4File(this)
         }

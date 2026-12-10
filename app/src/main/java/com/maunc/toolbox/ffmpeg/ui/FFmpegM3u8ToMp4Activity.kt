@@ -11,8 +11,8 @@ import com.maunc.base.ui.BaseActivity
 import com.maunc.toolbox.R
 import com.maunc.toolbox.commonbase.constant.COMMON_LOADING_DIALOG
 import com.maunc.toolbox.commonbase.constant.COMMON_NOTICE_DIALOG
-import com.maunc.toolbox.commonbase.ui.dialog.CommonLoadingDialog
-import com.maunc.toolbox.commonbase.ui.dialog.CommonNoticeDialog
+import com.maunc.base.ui.dialog.CommonLoadingDialog
+import com.maunc.base.ui.dialog.CommonNoticeDialog
 import com.maunc.toolbox.databinding.ActivityFfmpegM3u8ToMp4Binding
 import com.maunc.toolbox.ffmpeg.adapter.FFmpegM3u8ToMp4Adapter
 import com.maunc.toolbox.ffmpeg.constant.FFMPEG_ERROR

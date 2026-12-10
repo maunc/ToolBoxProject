@@ -83,3 +83,7 @@
 -keep class com.chad.library.adapter.base.viewholder.BaseDataBindingHolder { *; }
 -keep class * extends com.chad.library.adapter.base.viewholder.BaseDataBindingHolder { *; }
 
+
+# ARouter 通过类名发现生成的路由表
+-keep public class com.alibaba.android.arouter.routes.** { *; }
+-keep class * implements com.alibaba.android.arouter.facade.template.ISyringe { *; }

@@ -1,6 +1,7 @@
 package com.maunc.toolbox
 
 import android.util.Log
+import com.alibaba.android.arouter.launcher.ARouter
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelStore
 import androidx.lifecycle.ViewModelStoreOwner
@@ -24,6 +25,11 @@ class ToolBoxApplication : BaseApp(), ViewModelStoreOwner {
 
     override fun onCreate() {
         super.onCreate()
+        if (BuildConfig.DEBUG) {
+            ARouter.openLog()
+            ARouter.openDebug()
+        }
+        ARouter.init(this)
         val mmkvRootDir = MMKV.initialize(this)
         Log.e("MMKVRootDir", mmkvRootDir)
         applicationViewModel = ViewModelProvider(

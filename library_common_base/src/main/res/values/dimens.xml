@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <dimen name="common_tool_bar_height">60dp</dimen>
+    <dimen name="common_tool_bar_icon_size">30dp</dimen>
 
     <!--通用dp-->
     <dimen name="dp_0">0dp</dimen>
@@ -70,4 +72,9 @@
     <dimen name="dp_420">420dp</dimen>
     <dimen name="dp_500">500dp</dimen>
     <dimen name="dp_550">550dp</dimen>
+
+    <dimen name="common_dialog_height">200dp</dimen>
+    <dimen name="common_dialog_control_width">140dp</dimen>
+    <dimen name="common_dialog_control_height">55dp</dimen>
+    <dimen name="common_loading_dialog_size">190dp</dimen>
 </resources>
